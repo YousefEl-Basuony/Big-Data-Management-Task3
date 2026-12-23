@@ -1,0 +1,260 @@
+26/12/23 19:34:31 WARN Utils: Your hostname, modal resolves to a loopback address: 127.0.0.1; using 172.20.125.48 instead (on interface eth0)
+26/12/23 19:34:31 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/23 19:34:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+==========================================================================
+STEP 1: Create the SparkSession
+==========================================================================
+SparkSession created.
+Spark version   : 3.5.3
+Application name: Task 3 - Student Grades
+Master          : local[*]
+
+==========================================================================
+STEP 2: Load the CSV file into a DataFrame
+==========================================================================
+File loaded  : data/student-scores.csv
+Columns count: 17
+Columns      :
+    id, first_name, last_name, email, gender, part_time_job
+    absence_days, extracurricular_activities, weekly_self_study_hours, career_aspiration, math_score, history_score
+    physics_score, chemistry_score, biology_score, english_score, geography_score
+New column "grade" added = average of the seven subject scores (0-100).
+
+==========================================================================
+STEP 3: Display all records
+==========================================================================
+Total rows in the DataFrame: 2000
+Showing the first 20 rows, every column (the table is split in three parts):
++---+----------+---------+-------------------------------------+------+-------------+
+|id |first_name|last_name|email                                |gender|part_time_job|
++---+----------+---------+-------------------------------------+------+-------------+
+|1  |Paul      |Casey    |paul.casey.1@gslingacademy.com       |male  |false        |
+|2  |Danielle  |Sandoval |danielle.sandoval.2@gslingacademy.com|female|false        |
+|3  |Tina      |Andrews  |tina.andrews.3@gslingacademy.com     |female|false        |
+|4  |Tara      |Clark    |tara.clark.4@gslingacademy.com       |female|false        |
+|5  |Anthony   |Campos   |anthony.campos.5@gslingacademy.com   |male  |false        |
+|6  |Kelly     |Wade     |kelly.wade.6@gslingacademy.com       |female|false        |
+|7  |Anthony   |Smith    |anthony.smith.7@gslingacademy.com    |male  |false        |
+|8  |George    |Short    |george.short.8@gslingacademy.com     |male  |true         |
+|9  |Stanley   |Gutierrez|stanley.gutierrez.9@gslingacademy.com|male  |false        |
+|10 |Audrey    |Simpson  |audrey.simpson.10@gslingacademy.com  |female|false        |
+|11 |Gabrielle |White    |gabrielle.white.11@gslingacademy.com |female|false        |
+|12 |Clinton   |Randolph |clinton.randolph.12@gslingacademy.com|male  |false        |
+|13 |Patricia  |Gomez    |patricia.gomez.13@gslingacademy.com  |female|true         |
+|14 |Pamela    |Jackson  |pamela.jackson.14@gslingacademy.com  |female|false        |
+|15 |Laura     |Jackson  |laura.jackson.15@gslingacademy.com   |female|false        |
+|16 |Roger     |Wiley    |roger.wiley.16@gslingacademy.com     |male  |false        |
+|17 |Vicki     |Thompson |vicki.thompson.17@gslingacademy.com  |female|false        |
+|18 |Maxwell   |Davidson |maxwell.davidson.18@gslingacademy.com|male  |false        |
+|19 |Jonathan  |Werner   |jonathan.werner.19@gslingacademy.com |male  |false        |
+|20 |Angela    |Rios     |angela.rios.20@gslingacademy.com     |female|false        |
++---+----------+---------+-------------------------------------+------+-------------+
+only showing top 20 rows
+
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+|absence_days|extracurricular_activities|weekly_self_study_hours|career_aspiration |math_score|history_score|
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+|3           |false                     |27                     |Lawyer            |73        |81           |
+|2           |false                     |47                     |Doctor            |90        |86           |
+|9           |true                      |13                     |Government Officer|81        |97           |
+|5           |false                     |3                      |Artist            |71        |74           |
+|5           |false                     |10                     |Unknown           |84        |77           |
+|2           |false                     |26                     |Unknown           |93        |100          |
+|3           |true                      |23                     |Software Engineer |99        |96           |
+|2           |true                      |34                     |Software Engineer |95        |95           |
+|6           |false                     |25                     |Unknown           |94        |68           |
+|3           |true                      |18                     |Teacher           |98        |69           |
+|2           |false                     |7                      |Teacher           |65        |60           |
+|1           |false                     |7                      |Unknown           |80        |61           |
+|7           |false                     |4                      |Business Owner    |94        |59           |
+|10          |false                     |2                      |Business Owner    |66        |94           |
+|3           |false                     |39                     |Doctor            |96        |90           |
+|6           |false                     |0                      |Business Owner    |94        |50           |
+|3           |true                      |30                     |Scientist         |92        |64           |
+|2           |true                      |28                     |Software Engineer |86        |83           |
+|1           |false                     |37                     |Doctor            |92        |87           |
+|2           |false                     |27                     |Software Engineer |99        |65           |
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+only showing top 20 rows
+
++-------------+---------------+-------------+-------------+---------------+-----+
+|physics_score|chemistry_score|biology_score|english_score|geography_score|grade|
++-------------+---------------+-------------+-------------+---------------+-----+
+|93           |97             |63           |80           |87             |82.0 |
+|96           |100            |90           |88           |90             |91.43|
+|95           |96             |65           |77           |94             |86.43|
+|88           |80             |89           |63           |86             |78.71|
+|65           |65             |80           |74           |76             |74.43|
+|67           |78             |72           |80           |84             |82.0 |
+|97           |73             |88           |76           |64             |84.71|
+|82           |63             |84           |70           |85             |82.0 |
+|94           |85             |81           |74           |72             |81.14|
+|88           |71             |67           |71           |73             |76.71|
+|97           |94             |71           |81           |66             |76.29|
+|100          |65             |87           |64           |61             |74.0 |
+|69           |67             |89           |65           |73             |73.71|
+|86           |100            |57           |90           |63             |79.43|
+|86           |92             |92           |95           |87             |91.14|
+|78           |64             |79           |74           |84             |74.71|
+|93           |91             |80           |89           |72             |83.0 |
+|85           |79             |93           |76           |77             |82.71|
+|92           |99             |97           |87           |86             |91.43|
+|98           |75             |66           |72           |100            |82.14|
++-------------+---------------+-------------+-------------+---------------+-----+
+only showing top 20 rows
+
+
+==========================================================================
+STEP 4: Display the schema
+==========================================================================
+root
+ |-- id: integer (nullable = true)
+ |-- first_name: string (nullable = true)
+ |-- last_name: string (nullable = true)
+ |-- email: string (nullable = true)
+ |-- gender: string (nullable = true)
+ |-- part_time_job: boolean (nullable = true)
+ |-- absence_days: integer (nullable = true)
+ |-- extracurricular_activities: boolean (nullable = true)
+ |-- weekly_self_study_hours: integer (nullable = true)
+ |-- career_aspiration: string (nullable = true)
+ |-- math_score: integer (nullable = true)
+ |-- history_score: integer (nullable = true)
+ |-- physics_score: integer (nullable = true)
+ |-- chemistry_score: integer (nullable = true)
+ |-- biology_score: integer (nullable = true)
+ |-- english_score: integer (nullable = true)
+ |-- geography_score: integer (nullable = true)
+ |-- grade: double (nullable = true)
+
+
+==========================================================================
+STEP 5: Filter students with grade >= 80
+==========================================================================
+Students with grade >= 80: 1154
+Showing the first 10 of them, every column:
++---+----------+---------+-------------------------------------+------+-------------+
+|id |first_name|last_name|email                                |gender|part_time_job|
++---+----------+---------+-------------------------------------+------+-------------+
+|1  |Paul      |Casey    |paul.casey.1@gslingacademy.com       |male  |false        |
+|2  |Danielle  |Sandoval |danielle.sandoval.2@gslingacademy.com|female|false        |
+|3  |Tina      |Andrews  |tina.andrews.3@gslingacademy.com     |female|false        |
+|6  |Kelly     |Wade     |kelly.wade.6@gslingacademy.com       |female|false        |
+|7  |Anthony   |Smith    |anthony.smith.7@gslingacademy.com    |male  |false        |
+|8  |George    |Short    |george.short.8@gslingacademy.com     |male  |true         |
+|9  |Stanley   |Gutierrez|stanley.gutierrez.9@gslingacademy.com|male  |false        |
+|15 |Laura     |Jackson  |laura.jackson.15@gslingacademy.com   |female|false        |
+|17 |Vicki     |Thompson |vicki.thompson.17@gslingacademy.com  |female|false        |
+|18 |Maxwell   |Davidson |maxwell.davidson.18@gslingacademy.com|male  |false        |
++---+----------+---------+-------------------------------------+------+-------------+
+only showing top 10 rows
+
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+|absence_days|extracurricular_activities|weekly_self_study_hours|career_aspiration |math_score|history_score|
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+|3           |false                     |27                     |Lawyer            |73        |81           |
+|2           |false                     |47                     |Doctor            |90        |86           |
+|9           |true                      |13                     |Government Officer|81        |97           |
+|2           |false                     |26                     |Unknown           |93        |100          |
+|3           |true                      |23                     |Software Engineer |99        |96           |
+|2           |true                      |34                     |Software Engineer |95        |95           |
+|6           |false                     |25                     |Unknown           |94        |68           |
+|3           |false                     |39                     |Doctor            |96        |90           |
+|3           |true                      |30                     |Scientist         |92        |64           |
+|2           |true                      |28                     |Software Engineer |86        |83           |
++------------+--------------------------+-----------------------+------------------+----------+-------------+
+only showing top 10 rows
+
++-------------+---------------+-------------+-------------+---------------+-----+
+|physics_score|chemistry_score|biology_score|english_score|geography_score|grade|
++-------------+---------------+-------------+-------------+---------------+-----+
+|93           |97             |63           |80           |87             |82.0 |
+|96           |100            |90           |88           |90             |91.43|
+|95           |96             |65           |77           |94             |86.43|
+|67           |78             |72           |80           |84             |82.0 |
+|97           |73             |88           |76           |64             |84.71|
+|82           |63             |84           |70           |85             |82.0 |
+|94           |85             |81           |74           |72             |81.14|
+|86           |92             |92           |95           |87             |91.14|
+|93           |91             |80           |89           |72             |83.0 |
+|85           |79             |93           |76           |77             |82.71|
++-------------+---------------+-------------+-------------+---------------+-----+
+only showing top 10 rows
+
+
+==========================================================================
+STEP 6: Count the total number of students
+==========================================================================
+Total number of students (all rows)      : 2000
+Number of students with grade >= 80      : 1154
+
+==========================================================================
+STEP 7: Average grade
+==========================================================================
+Average grade of ALL students            : 80.98
+Average grade of students with grade >= 80: 84.98
+
+The same values using groupBy for a check:
++--------+-------------+
+|above_80|average_grade|
++--------+-------------+
+|false   |75.52        |
+|true    |84.98        |
++--------+-------------+
+
+
+==========================================================================
+STEP 8: Display names and grades only
+==========================================================================
+Selected columns only: first_name, last_name, grade
++----------+---------+-----+
+|first_name|last_name|grade|
++----------+---------+-----+
+|Paul      |Casey    |82.0 |
+|Danielle  |Sandoval |91.43|
+|Tina      |Andrews  |86.43|
+|Kelly     |Wade     |82.0 |
+|Anthony   |Smith    |84.71|
+|George    |Short    |82.0 |
+|Stanley   |Gutierrez|81.14|
+|Laura     |Jackson  |91.14|
+|Vicki     |Thompson |83.0 |
+|Maxwell   |Davidson |82.71|
+|Jonathan  |Werner   |91.43|
+|Angela    |Rios     |82.14|
+|Tim       |Nichols  |86.0 |
+|Cassandra |West     |90.29|
+|Patricia  |Chavez   |89.71|
+|Jason     |Williams |84.86|
+|Peter     |Gibbs    |81.86|
+|Angie     |Miller   |84.14|
+|Timothy   |Bryant   |81.29|
+|Phyllis   |Diaz     |81.14|
++----------+---------+-----+
+only showing top 20 rows
+
+
+==========================================================================
+STEP 9: Save the filtered results to a CSV file
+==========================================================================
+Filtered results saved to: output/high_achievers
+Files written:
+    _SUCCESS
+    part-00000-dd47e557-dec1-43f4-8a48-5202c8208e23-c000.csv
+Rows read back from the saved CSV: 1154
++----------+---------+-----+
+|first_name|last_name|grade|
++----------+---------+-----+
+|Paul      |Casey    |82.0 |
+|Danielle  |Sandoval |91.43|
+|Tina      |Andrews  |86.43|
+|Kelly     |Wade     |82.0 |
+|Anthony   |Smith    |84.71|
++----------+---------+-----+
+only showing top 5 rows
+
+
+Done. SparkSession stopped.

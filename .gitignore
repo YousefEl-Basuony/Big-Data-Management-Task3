@@ -1,0 +1,7 @@
+.git
+__pycache__/
+*.crc
+make_notebook.py
+build_report.py
+render_shots.py
+Big-Data-Management-Task3.zip

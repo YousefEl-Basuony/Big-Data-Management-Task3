@@ -1,0 +1,1155 @@
+id,first_name,last_name,email,gender,part_time_job,absence_days,extracurricular_activities,weekly_self_study_hours,career_aspiration,math_score,history_score,physics_score,chemistry_score,biology_score,english_score,geography_score,grade
+1,Paul,Casey,paul.casey.1@gslingacademy.com,male,false,3,false,27,Lawyer,73,81,93,97,63,80,87,82.0
+2,Danielle,Sandoval,danielle.sandoval.2@gslingacademy.com,female,false,2,false,47,Doctor,90,86,96,100,90,88,90,91.43
+3,Tina,Andrews,tina.andrews.3@gslingacademy.com,female,false,9,true,13,Government Officer,81,97,95,96,65,77,94,86.43
+6,Kelly,Wade,kelly.wade.6@gslingacademy.com,female,false,2,false,26,Unknown,93,100,67,78,72,80,84,82.0
+7,Anthony,Smith,anthony.smith.7@gslingacademy.com,male,false,3,true,23,Software Engineer,99,96,97,73,88,76,64,84.71
+8,George,Short,george.short.8@gslingacademy.com,male,true,2,true,34,Software Engineer,95,95,82,63,84,70,85,82.0
+9,Stanley,Gutierrez,stanley.gutierrez.9@gslingacademy.com,male,false,6,false,25,Unknown,94,68,94,85,81,74,72,81.14
+15,Laura,Jackson,laura.jackson.15@gslingacademy.com,female,false,3,false,39,Doctor,96,90,86,92,92,95,87,91.14
+17,Vicki,Thompson,vicki.thompson.17@gslingacademy.com,female,false,3,true,30,Scientist,92,64,93,91,80,89,72,83.0
+18,Maxwell,Davidson,maxwell.davidson.18@gslingacademy.com,male,false,2,true,28,Software Engineer,86,83,85,79,93,76,77,82.71
+19,Jonathan,Werner,jonathan.werner.19@gslingacademy.com,male,false,1,false,37,Doctor,92,87,92,99,97,87,86,91.43
+20,Angela,Rios,angela.rios.20@gslingacademy.com,female,false,2,false,27,Software Engineer,99,65,98,75,66,72,100,82.14
+21,Tim,Nichols,tim.nichols.21@gslingacademy.com,male,true,3,false,15,Software Engineer,100,90,72,98,73,97,72,86.0
+25,Cassandra,West,cassandra.west.25@gslingacademy.com,female,false,4,false,35,Software Engineer,87,91,90,88,95,88,93,90.29
+26,Patricia,Chavez,patricia.chavez.26@gslingacademy.com,female,false,5,false,22,Doctor,92,86,87,81,93,90,99,89.71
+27,Jason,Williams,jason.williams.27@gslingacademy.com,male,false,3,false,34,Banker,100,77,80,94,63,90,90,84.86
+28,Peter,Gibbs,peter.gibbs.28@gslingacademy.com,male,false,0,false,23,Writer,64,75,93,79,81,96,85,81.86
+31,Angie,Miller,angie.miller.31@gslingacademy.com,female,false,0,false,14,Software Engineer,88,69,87,100,88,85,72,84.14
+33,Timothy,Bryant,timothy.bryant.33@gslingacademy.com,male,false,4,false,30,Accountant,77,96,98,89,85,62,62,81.29
+34,Phyllis,Diaz,phyllis.diaz.34@gslingacademy.com,female,false,1,false,24,Banker,99,84,84,78,78,77,68,81.14
+35,Lisa,Burns,lisa.burns.35@gslingacademy.com,female,false,3,true,31,Unknown,90,93,91,80,86,69,62,81.57
+37,Ryan,Lee,ryan.lee.37@gslingacademy.com,male,false,2,true,19,Construction Engineer,99,94,87,71,89,91,96,89.57
+38,Michael,Gilmore,michael.gilmore.38@gslingacademy.com,male,false,1,false,29,Construction Engineer,92,100,85,89,81,91,88,89.43
+41,Emily,Holloway,emily.holloway.41@gslingacademy.com,female,false,4,false,31,Software Engineer,85,97,64,90,79,81,81,82.43
+43,Lauren,Farmer,lauren.farmer.43@gslingacademy.com,female,true,6,false,3,Business Owner,93,94,92,77,87,98,63,86.29
+44,Pamela,Cole,pamela.cole.44@gslingacademy.com,female,false,4,false,3,Game Developer,97,99,85,96,91,68,66,86.0
+47,Elizabeth,Martin,elizabeth.martin.47@gslingacademy.com,female,false,5,true,27,Lawyer,71,85,93,68,100,91,87,85.0
+51,Christopher,Stewart,christopher.stewart.51@gslingacademy.com,male,false,6,true,16,Stock Investor,76,72,96,65,89,87,94,82.71
+54,Lindsay,Pruitt,lindsay.pruitt.54@gslingacademy.com,female,false,3,false,32,Banker,90,96,86,61,89,98,68,84.0
+55,Jamie,Taylor,jamie.taylor.55@gslingacademy.com,male,false,2,false,3,Game Developer,85,100,92,68,60,77,83,80.71
+56,Jennifer,Murphy,jennifer.murphy.56@gslingacademy.com,female,false,6,false,31,Software Engineer,91,60,84,88,76,71,99,81.29
+57,Melissa,Lee,melissa.lee.57@gslingacademy.com,female,false,3,false,21,Unknown,95,72,79,86,87,81,62,80.29
+58,David,Vaughn,david.vaughn.58@gslingacademy.com,male,true,2,false,18,Banker,94,78,73,97,67,78,99,83.71
+59,Jacob,Hanson,jacob.hanson.59@gslingacademy.com,male,false,7,false,26,Software Engineer,94,89,64,96,91,95,77,86.57
+60,Casey,May,casey.may.60@gslingacademy.com,male,false,4,false,23,Software Engineer,89,99,90,79,85,96,98,90.86
+61,Michelle,Roman,michelle.roman.61@gslingacademy.com,female,false,2,false,1,Game Developer,91,81,88,71,78,83,76,81.14
+62,Brittany,Koch,brittany.koch.62@gslingacademy.com,female,false,5,false,33,Lawyer,83,86,61,99,99,88,73,84.14
+64,Veronica,Cameron,veronica.cameron.64@gslingacademy.com,female,false,1,false,34,Banker,83,97,65,88,67,95,69,80.57
+67,Anthony,Smith,anthony.smith.67@gslingacademy.com,male,false,3,false,27,Software Engineer,92,86,66,69,100,71,80,80.57
+70,Raymond,Shea,raymond.shea.70@gslingacademy.com,male,false,10,true,22,Banker,99,81,96,69,91,87,83,86.57
+71,Jill,Perez,jill.perez.71@gslingacademy.com,female,false,1,false,15,Designer,89,66,93,81,86,88,70,81.86
+72,Kimberly,Bonilla,kimberly.bonilla.72@gslingacademy.com,female,true,3,false,22,Writer,62,87,93,83,93,97,73,84.0
+76,Andrea,Case,andrea.case.76@gslingacademy.com,female,false,7,true,27,Software Engineer,99,90,96,92,100,98,77,93.14
+77,Jennifer,Garcia,jennifer.garcia.77@gslingacademy.com,female,false,3,false,24,Software Engineer,87,63,60,90,89,99,80,81.14
+78,Rhonda,Davenport,rhonda.davenport.78@gslingacademy.com,female,false,1,true,5,Unknown,75,91,80,93,74,93,65,81.57
+80,Shawn,Chase,shawn.chase.80@gslingacademy.com,male,false,3,false,16,Software Engineer,87,79,89,68,93,75,92,83.29
+84,Charles,Butler,charles.butler.84@gslingacademy.com,male,false,7,false,32,Scientist,85,65,99,100,88,93,72,86.0
+88,Yvette,Bridges,yvette.bridges.88@gslingacademy.com,female,false,3,true,14,Software Engineer,99,95,83,89,81,63,70,82.86
+89,Robert,Atkins,robert.atkins.89@gslingacademy.com,male,false,3,false,16,Stock Investor,93,96,68,87,69,89,100,86.0
+92,James,Santiago,james.santiago.92@gslingacademy.com,male,false,4,false,10,Government Officer,68,82,95,63,62,98,93,80.14
+93,Robert,Parsons,robert.parsons.93@gslingacademy.com,male,false,5,false,31,Software Engineer,98,73,73,77,87,98,83,84.14
+94,Jacob,Brown,jacob.brown.94@gslingacademy.com,male,false,4,false,34,Stock Investor,79,92,79,76,84,67,86,80.43
+95,Natalie,Robinson,natalie.robinson.95@gslingacademy.com,female,false,5,false,3,Unknown,78,79,73,96,64,93,85,81.14
+96,Victoria,Jones,victoria.jones.96@gslingacademy.com,female,false,2,true,34,Software Engineer,100,98,89,85,81,64,94,87.29
+97,Natasha,Hansen,natasha.hansen.97@gslingacademy.com,female,false,3,true,2,Artist,86,76,84,93,76,69,91,82.14
+98,Thomas,White,thomas.white.98@gslingacademy.com,male,false,3,false,4,Real Estate Developer,87,89,93,98,79,72,88,86.57
+99,Derrick,Figueroa,derrick.figueroa.99@gslingacademy.com,male,true,0,false,28,Lawyer,100,93,85,61,96,83,86,86.29
+100,Kimberly,Ward,kimberly.ward.100@gslingacademy.com,female,false,0,false,5,Game Developer,85,89,94,69,99,93,98,89.57
+101,Rhonda,Jones,rhonda.jones.101@gslingacademy.com,female,false,2,false,4,Artist,87,73,98,91,79,60,77,80.71
+102,Abigail,Perez,abigail.perez.102@gslingacademy.com,female,false,2,false,25,Software Engineer,96,80,100,61,81,98,65,83.0
+103,James,Yang,james.yang.103@gslingacademy.com,male,false,5,false,29,Writer,76,87,64,74,73,90,99,80.43
+105,Emma,Wright,emma.wright.105@gslingacademy.com,female,false,7,false,2,Business Owner,65,60,100,91,87,78,99,82.86
+106,Cynthia,Brown,cynthia.brown.106@gslingacademy.com,female,false,2,false,0,Real Estate Developer,98,97,62,89,62,95,77,82.86
+107,Erin,Kelley,erin.kelley.107@gslingacademy.com,female,false,3,false,16,Accountant,91,80,97,89,94,95,84,90.0
+108,Benjamin,Morse,benjamin.morse.108@gslingacademy.com,male,false,3,true,31,Scientist,86,81,83,81,81,77,86,82.14
+109,Alexandra,Gibson,alexandra.gibson.109@gslingacademy.com,female,false,1,false,4,Unknown,91,93,72,61,61,87,95,80.0
+111,Joshua,Gonzalez,joshua.gonzalez.111@gslingacademy.com,male,false,4,false,24,Stock Investor,76,89,89,83,89,90,64,82.86
+121,Jordan,Bennett,jordan.bennett.121@gslingacademy.com,female,true,0,false,13,Teacher,66,90,83,80,76,90,91,82.29
+122,Antonio,Caldwell,antonio.caldwell.122@gslingacademy.com,male,false,4,false,26,Doctor,98,92,91,99,97,88,75,91.43
+123,Jacob,Reyes,jacob.reyes.123@gslingacademy.com,male,false,4,false,41,Doctor,94,94,94,89,85,86,85,89.57
+124,Wendy,Lewis,wendy.lewis.124@gslingacademy.com,female,false,3,false,47,Doctor,96,100,96,91,91,96,89,94.14
+127,Brian,Lee,brian.lee.127@gslingacademy.com,male,false,1,false,3,Game Developer,89,67,86,87,87,68,78,80.29
+128,Mario,Taylor,mario.taylor.128@gslingacademy.com,male,false,4,true,14,Accountant,96,67,80,83,86,77,75,80.57
+130,Michael,Miller,michael.miller.130@gslingacademy.com,male,false,6,true,27,Unknown,99,97,64,90,87,68,69,82.0
+131,Amanda,Vasquez,amanda.vasquez.131@gslingacademy.com,female,true,5,false,25,Stock Investor,96,73,90,85,63,84,87,82.57
+135,Christopher,Jenkins,christopher.jenkins.135@gslingacademy.com,male,false,1,false,3,Designer,87,62,87,96,85,90,74,83.0
+138,Michelle,Hill,michelle.hill.138@gslingacademy.com,female,false,1,true,11,Banker,79,97,76,67,61,90,95,80.71
+139,Jessica,Boyd,jessica.boyd.139@gslingacademy.com,female,false,4,false,23,Software Engineer,90,94,98,96,68,82,81,87.0
+140,Lawrence,Russell,lawrence.russell.140@gslingacademy.com,male,false,2,false,23,Doctor,97,71,82,80,97,93,78,85.43
+141,James,Singh,james.singh.141@gslingacademy.com,male,false,0,false,16,Software Engineer,88,69,87,81,77,67,93,80.29
+142,Marc,Villanueva,marc.villanueva.142@gslingacademy.com,male,true,2,true,3,Artist,71,85,77,89,98,63,100,83.29
+143,Cathy,Wilson,cathy.wilson.143@gslingacademy.com,female,false,1,false,29,Lawyer,70,99,79,96,60,97,100,85.86
+144,Adam,Mitchell,adam.mitchell.144@gslingacademy.com,male,false,3,true,18,Software Engineer,93,68,76,99,80,80,75,81.57
+146,Victor,Jones,victor.jones.146@gslingacademy.com,male,false,3,false,6,Real Estate Developer,83,72,68,94,100,98,92,86.71
+148,Matthew,Jackson,matthew.jackson.148@gslingacademy.com,male,false,0,false,34,Lawyer,92,90,65,79,96,87,74,83.29
+149,Tanya,Nichols,tanya.nichols.149@gslingacademy.com,female,false,4,true,22,Unknown,69,91,82,99,94,75,74,83.43
+153,Elizabeth,Robinson,elizabeth.robinson.153@gslingacademy.com,female,false,5,false,18,Unknown,91,100,84,72,84,90,82,86.14
+155,Nancy,Moore,nancy.moore.155@gslingacademy.com,female,false,1,false,33,Software Engineer,89,73,85,84,73,81,98,83.29
+156,Matthew,Newman,matthew.newman.156@gslingacademy.com,male,false,0,true,13,Unknown,96,71,88,74,80,92,65,80.86
+157,Anita,Moore,anita.moore.157@gslingacademy.com,female,false,0,true,17,Unknown,66,99,85,90,76,64,95,82.14
+163,Troy,Shepherd,troy.shepherd.163@gslingacademy.com,male,false,4,false,33,Construction Engineer,86,88,99,79,93,97,91,90.43
+164,Nicholas,Clayton,nicholas.clayton.164@gslingacademy.com,male,false,1,true,44,Doctor,86,100,100,96,95,97,93,95.29
+165,Denise,Schneider,denise.schneider.165@gslingacademy.com,female,false,1,false,15,Teacher,88,72,96,60,90,80,88,82.0
+166,Lisa,Silva,lisa.silva.166@gslingacademy.com,female,false,2,false,5,Game Developer,92,81,99,98,77,80,73,85.71
+169,Fernando,Sexton,fernando.sexton.169@gslingacademy.com,male,false,1,false,9,Unknown,97,96,66,96,71,97,66,84.14
+170,Evan,Christian,evan.christian.170@gslingacademy.com,male,false,4,true,34,Software Engineer,100,62,67,97,73,84,99,83.14
+171,Rebecca,Norris,rebecca.norris.171@gslingacademy.com,female,false,1,false,34,Lawyer,91,98,76,99,65,98,71,85.43
+174,John,Bennett,john.bennett.174@gslingacademy.com,male,false,1,false,33,Lawyer,100,96,75,68,77,97,81,84.86
+176,Jeremy,Barnes,jeremy.barnes.176@gslingacademy.com,male,false,2,false,20,Unknown,68,100,89,75,84,78,90,83.43
+177,John,Brown,john.brown.177@gslingacademy.com,male,false,3,false,15,Accountant,97,92,95,75,95,90,83,89.57
+178,Traci,Boyd,traci.boyd.178@gslingacademy.com,female,false,3,false,26,Banker,76,94,77,88,85,91,61,81.71
+179,Elizabeth,Butler,elizabeth.butler.179@gslingacademy.com,female,false,5,false,35,Software Engineer,91,99,94,94,95,98,89,94.29
+180,Alex,Clark,alex.clark.180@gslingacademy.com,male,false,4,false,12,Construction Engineer,85,73,89,73,97,66,79,80.29
+182,Jason,Bell,jason.bell.182@gslingacademy.com,male,false,1,false,31,Lawyer,73,99,75,70,100,86,62,80.71
+183,Victoria,Donaldson,victoria.donaldson.183@gslingacademy.com,female,false,3,true,28,Unknown,65,90,75,96,91,93,85,85.0
+185,Rachel,Hill,rachel.hill.185@gslingacademy.com,female,false,1,false,33,Software Engineer,92,84,85,77,81,69,95,83.29
+187,Joan,Cohen,joan.cohen.187@gslingacademy.com,female,false,5,true,9,Real Estate Developer,78,99,64,99,65,84,80,81.29
+189,Steven,Walker,steven.walker.189@gslingacademy.com,male,false,5,false,26,Unknown,70,77,91,96,100,89,67,84.29
+190,Sonia,Bowers,sonia.bowers.190@gslingacademy.com,female,false,5,false,30,Scientist,95,79,98,95,89,99,87,91.71
+191,Penny,Perez,penny.perez.191@gslingacademy.com,female,false,7,false,1,Game Developer,99,82,93,83,92,90,60,85.57
+193,Vanessa,Sweeney,vanessa.sweeney.193@gslingacademy.com,female,false,2,false,2,Game Developer,85,90,85,74,96,71,80,83.0
+194,Adam,Edwards,adam.edwards.194@gslingacademy.com,male,false,5,false,9,Stock Investor,91,94,82,100,68,66,69,81.43
+195,Angelica,Johnson,angelica.johnson.195@gslingacademy.com,female,false,2,false,30,Scientist,85,64,93,80,82,70,94,81.14
+199,Karen,Watson,karen.watson.199@gslingacademy.com,female,false,1,false,24,Software Engineer,95,72,94,96,91,61,94,86.14
+201,Anthony,Jackson,anthony.jackson.201@gslingacademy.com,male,false,1,true,34,Accountant,82,81,100,81,60,79,96,82.71
+202,Jordan,Perez,jordan.perez.202@gslingacademy.com,male,false,6,true,27,Software Engineer,99,73,91,91,93,80,100,89.57
+205,April,Ryan,april.ryan.205@gslingacademy.com,female,false,1,false,1,Artist,98,95,90,81,82,86,98,90.0
+206,Maxwell,Davis,maxwell.davis.206@gslingacademy.com,male,false,3,false,17,Software Engineer,97,78,81,67,90,95,79,83.86
+207,Matthew,Guzman,matthew.guzman.207@gslingacademy.com,male,false,5,false,0,Unknown,99,86,68,94,97,77,92,87.57
+211,Tim,Turner,tim.turner.211@gslingacademy.com,male,false,0,false,41,Doctor,96,88,90,100,94,87,96,93.0
+215,Tammy,Miller,tammy.miller.215@gslingacademy.com,female,false,3,false,17,Banker,84,62,92,74,73,98,91,82.0
+216,Chad,Morgan,chad.morgan.216@gslingacademy.com,male,false,2,false,2,Artist,100,90,82,79,94,83,78,86.57
+217,Samantha,Maldonado,samantha.maldonado.217@gslingacademy.com,female,false,4,false,33,Banker,82,71,93,90,90,76,97,85.57
+218,Marie,Martin,marie.martin.218@gslingacademy.com,female,false,5,false,29,Banker,75,88,65,80,76,94,97,82.14
+220,Joseph,Morris,joseph.morris.220@gslingacademy.com,male,false,6,true,34,Banker,99,88,72,76,68,92,72,81.0
+221,Charles,Parker,charles.parker.221@gslingacademy.com,male,false,3,false,2,Real Estate Developer,99,76,94,88,75,66,84,83.14
+222,Rachel,Alvarez,rachel.alvarez.222@gslingacademy.com,female,false,3,false,22,Software Engineer,95,87,79,95,84,90,74,86.29
+227,Emily,Mcclure,emily.mcclure.227@gslingacademy.com,female,false,7,false,3,Business Owner,75,76,88,65,97,83,85,81.29
+228,Angela,Thomas,angela.thomas.228@gslingacademy.com,female,false,7,true,17,Software Engineer,91,78,72,69,77,91,96,82.0
+229,Roberto,Evans,roberto.evans.229@gslingacademy.com,male,false,3,false,6,Real Estate Developer,92,95,61,98,89,85,80,85.71
+231,William,Torres,william.torres.231@gslingacademy.com,male,true,2,false,35,Software Engineer,87,91,98,94,100,87,89,92.29
+232,Lisa,Gardner,lisa.gardner.232@gslingacademy.com,female,false,3,false,17,Software Engineer,97,88,87,61,86,92,94,86.43
+233,Catherine,Owens,catherine.owens.233@gslingacademy.com,female,false,1,false,7,Government Officer,97,92,79,88,92,99,85,90.29
+234,Keith,Summers,keith.summers.234@gslingacademy.com,male,false,5,false,16,Designer,98,88,92,84,90,90,71,87.57
+235,Linda,Adams,linda.adams.235@gslingacademy.com,female,false,1,false,20,Software Engineer,96,67,88,95,82,75,84,83.86
+236,Michael,Wright,michael.wright.236@gslingacademy.com,male,true,7,false,0,Business Owner,98,89,81,56,72,74,94,80.57
+237,Kyle,James,kyle.james.237@gslingacademy.com,male,false,2,false,27,Lawyer,87,82,95,81,85,84,73,83.86
+238,Christopher,Cook,christopher.cook.238@gslingacademy.com,male,false,0,false,24,Construction Engineer,96,80,86,94,63,72,75,80.86
+239,John,Conley,john.conley.239@gslingacademy.com,male,false,2,false,30,Unknown,82,74,77,95,81,76,91,82.29
+240,David,Barnett,david.barnett.240@gslingacademy.com,male,false,6,false,20,Software Engineer,100,72,99,64,70,93,67,80.71
+241,Peter,Garner,peter.garner.241@gslingacademy.com,male,false,0,false,27,Software Engineer,91,81,91,76,100,92,87,88.29
+243,Heidi,Jones,heidi.jones.243@gslingacademy.com,female,false,6,false,16,Banker,75,95,84,87,78,82,86,83.86
+245,Dustin,Dodson,dustin.dodson.245@gslingacademy.com,male,false,4,true,24,Accountant,94,62,97,96,74,68,69,80.0
+247,Willie,Ellis,willie.ellis.247@gslingacademy.com,male,false,1,false,15,Government Officer,84,91,94,66,78,71,93,82.43
+248,Robert,Hawkins,robert.hawkins.248@gslingacademy.com,male,false,3,false,25,Stock Investor,92,81,68,96,99,92,79,86.71
+249,Stacy,Jordan,stacy.jordan.249@gslingacademy.com,female,false,2,false,32,Software Engineer,95,84,95,72,62,80,83,81.57
+250,Robert,Swanson,robert.swanson.250@gslingacademy.com,male,false,3,false,35,Lawyer,90,88,94,99,92,87,97,92.43
+251,Holly,Henderson,holly.henderson.251@gslingacademy.com,female,false,3,false,3,Artist,93,100,87,66,85,96,87,87.71
+253,Vincent,Robertson,vincent.robertson.253@gslingacademy.com,male,false,1,false,3,Game Developer,97,80,80,65,91,67,84,80.57
+255,Nathan,Riley,nathan.riley.255@gslingacademy.com,male,false,3,false,35,Unknown,85,85,92,86,99,86,93,89.43
+256,Andrea,Sutton,andrea.sutton.256@gslingacademy.com,female,false,7,true,35,Software Engineer,91,87,89,97,93,87,100,92.0
+257,Tracey,Turner,tracey.turner.257@gslingacademy.com,female,false,7,true,14,Accountant,82,95,92,62,73,75,93,81.71
+261,Sarah,Santiago,sarah.santiago.261@gslingacademy.com,female,false,3,false,35,Software Engineer,86,91,92,96,90,96,90,91.57
+262,Christopher,Cruz,christopher.cruz.262@gslingacademy.com,male,false,4,false,2,Artist,76,93,65,95,76,88,88,83.0
+264,Jessica,Waters,jessica.waters.264@gslingacademy.com,female,false,3,false,31,Lawyer,91,96,77,76,80,97,80,85.29
+266,Adam,Kane,adam.kane.266@gslingacademy.com,male,false,3,false,19,Unknown,97,94,81,97,79,86,63,85.29
+267,Patricia,Gonzalez,patricia.gonzalez.267@gslingacademy.com,female,false,3,true,15,Banker,100,86,74,96,80,99,76,87.29
+268,Whitney,Holmes,whitney.holmes.268@gslingacademy.com,female,false,1,false,30,Doctor,96,68,87,96,91,68,65,81.57
+269,Rachel,Hamilton,rachel.hamilton.269@gslingacademy.com,female,false,7,false,17,Banker,94,64,100,71,84,92,99,86.29
+273,Kevin,Camacho,kevin.camacho.273@gslingacademy.com,male,false,0,false,25,Unknown,85,70,73,95,100,70,94,83.86
+275,Randy,Rodriguez,randy.rodriguez.275@gslingacademy.com,male,false,1,false,24,Lawyer,90,89,82,74,67,92,82,82.29
+277,Kim,Flores,kim.flores.277@gslingacademy.com,female,true,7,false,1,Business Owner,95,73,61,91,84,92,94,84.29
+278,Robert,Salazar,robert.salazar.278@gslingacademy.com,male,false,1,true,33,Lawyer,76,81,96,74,75,80,98,82.86
+279,Victoria,Vasquez,victoria.vasquez.279@gslingacademy.com,female,false,1,false,11,Designer,71,98,96,60,90,79,72,80.86
+280,Ricardo,Macias,ricardo.macias.280@gslingacademy.com,male,false,3,false,10,Banker,95,60,87,71,91,84,98,83.71
+281,Brandi,Bauer,brandi.bauer.281@gslingacademy.com,female,false,7,true,15,Software Engineer,92,88,76,93,69,75,97,84.29
+282,Jorge,Roth,jorge.roth.282@gslingacademy.com,male,false,5,false,34,Scientist,82,95,96,100,89,64,91,88.14
+283,Benjamin,Davis,benjamin.davis.283@gslingacademy.com,male,false,3,false,30,Lawyer,85,94,83,76,77,81,92,84.0
+284,Nancy,Pierce,nancy.pierce.284@gslingacademy.com,female,true,4,true,4,Artist,82,85,75,92,76,95,85,84.29
+285,Catherine,Weiss,catherine.weiss.285@gslingacademy.com,female,false,2,false,28,Stock Investor,98,77,94,63,69,88,100,84.14
+286,Jacob,Perez,jacob.perez.286@gslingacademy.com,male,false,5,true,29,Doctor,93,96,94,84,91,67,68,84.71
+287,Penny,Zuniga,penny.zuniga.287@gslingacademy.com,female,false,7,true,30,Lawyer,84,97,60,100,83,88,94,86.57
+290,Lisa,White,lisa.white.290@gslingacademy.com,female,false,6,false,16,Software Engineer,92,70,60,94,87,90,86,82.71
+292,Cynthia,Shields,cynthia.shields.292@gslingacademy.com,female,true,1,false,4,Game Developer,89,67,97,67,75,94,93,83.14
+293,Pamela,Wilkinson,pamela.wilkinson.293@gslingacademy.com,female,false,8,false,32,Accountant,99,88,84,87,36,96,86,82.29
+294,Brenda,Nichols,brenda.nichols.294@gslingacademy.com,female,false,2,false,12,Banker,95,82,93,99,66,93,86,87.71
+295,Laura,Rodriguez,laura.rodriguez.295@gslingacademy.com,female,true,6,false,5,Designer,72,92,67,100,70,94,81,82.29
+298,Tracy,Johnson,tracy.johnson.298@gslingacademy.com,male,false,2,false,2,Game Developer,97,74,97,60,65,90,97,82.86
+300,Joseph,Landry,joseph.landry.300@gslingacademy.com,male,false,3,false,20,Software Engineer,88,60,81,85,87,90,76,81.0
+302,Heather,Faulkner,heather.faulkner.302@gslingacademy.com,female,false,10,false,26,Banker,77,62,97,82,74,98,95,83.57
+303,Wanda,Baxter,wanda.baxter.303@gslingacademy.com,female,false,3,false,22,Accountant,89,81,99,71,67,74,89,81.43
+308,Jessica,Diaz,jessica.diaz.308@gslingacademy.com,female,false,5,false,43,Doctor,90,96,100,87,100,90,89,93.14
+310,Miranda,Johnson,miranda.johnson.310@gslingacademy.com,female,false,2,false,19,Software Engineer,89,64,74,97,95,77,88,83.43
+312,Erik,Butler,erik.butler.312@gslingacademy.com,male,false,1,false,34,Scientist,87,90,89,88,93,87,70,86.29
+313,Tiffany,Jones,tiffany.jones.313@gslingacademy.com,female,false,4,true,31,Scientist,75,98,96,85,81,69,90,84.86
+314,Brandy,Campbell,brandy.campbell.314@gslingacademy.com,female,false,4,false,11,Teacher,80,85,98,99,92,70,96,88.57
+315,Joel,Hicks,joel.hicks.315@gslingacademy.com,male,false,2,false,35,Unknown,85,87,87,90,91,91,99,90.0
+317,Nancy,Jones,nancy.jones.317@gslingacademy.com,female,true,0,false,22,Unknown,63,60,92,88,90,68,100,80.14
+318,Jody,Mueller,jody.mueller.318@gslingacademy.com,female,false,3,false,2,Game Developer,99,99,87,80,89,78,87,88.43
+320,Taylor,Klein,taylor.klein.320@gslingacademy.com,female,false,4,false,34,Software Engineer,87,84,62,76,89,83,93,82.0
+321,David,Barron,david.barron.321@gslingacademy.com,male,true,6,false,17,Software Engineer,90,75,71,64,97,89,88,82.0
+322,Kevin,Thompson,kevin.thompson.322@gslingacademy.com,male,false,6,false,34,Doctor,94,83,99,100,94,91,69,90.0
+324,David,Wright,david.wright.324@gslingacademy.com,male,false,3,false,8,Unknown,96,81,95,78,79,65,86,82.86
+326,Laura,Miller,laura.miller.326@gslingacademy.com,female,false,1,true,26,Lawyer,74,92,81,79,74,85,86,81.57
+327,Steven,Barrett,steven.barrett.327@gslingacademy.com,male,false,1,false,13,Writer,96,91,96,69,70,99,70,84.43
+328,Miranda,Ruiz,miranda.ruiz.328@gslingacademy.com,female,false,1,true,4,Government Officer,79,77,62,98,76,99,82,81.86
+333,Jeffrey,Shannon,jeffrey.shannon.333@gslingacademy.com,male,false,1,false,31,Construction Engineer,87,100,86,60,80,78,96,83.86
+334,Angela,Park,angela.park.334@gslingacademy.com,female,false,3,false,8,Teacher,69,99,78,85,98,86,73,84.0
+337,Scott,Hughes,scott.hughes.337@gslingacademy.com,male,false,2,false,7,Government Officer,83,81,88,82,97,83,74,84.0
+338,Cody,Jimenez,cody.jimenez.338@gslingacademy.com,male,false,1,false,32,Lawyer,100,89,95,63,67,92,75,83.0
+340,James,Young,james.young.340@gslingacademy.com,male,false,9,false,4,Business Owner,45,98,95,66,84,83,100,81.57
+341,Laura,Dawson,laura.dawson.341@gslingacademy.com,female,false,5,false,15,Government Officer,73,75,94,82,71,90,75,80.0
+342,Donald,Carson,donald.carson.342@gslingacademy.com,male,false,2,false,2,Game Developer,95,83,96,97,72,77,61,83.0
+343,Wayne,Lane,wayne.lane.343@gslingacademy.com,male,false,8,true,32,Lawyer,96,95,61,72,71,83,96,82.0
+344,Robert,Johnson,robert.johnson.344@gslingacademy.com,male,false,2,false,24,Construction Engineer,94,72,96,93,93,79,64,84.43
+345,Melissa,Le,melissa.le.345@gslingacademy.com,female,false,1,false,18,Teacher,92,69,69,60,90,88,95,80.43
+347,Dawn,Gomez,dawn.gomez.347@gslingacademy.com,female,true,3,false,24,Banker,85,74,65,76,100,95,68,80.43
+348,Ricky,Nichols,ricky.nichols.348@gslingacademy.com,male,false,1,false,16,Designer,65,90,68,99,74,82,86,80.57
+349,Henry,Pitts,henry.pitts.349@gslingacademy.com,male,false,1,false,15,Writer,64,81,95,87,86,91,80,83.43
+350,Christopher,Price,christopher.price.350@gslingacademy.com,male,false,3,false,26,Software Engineer,100,88,94,67,62,66,96,81.86
+352,Tammy,Barry,tammy.barry.352@gslingacademy.com,female,false,1,false,5,Game Developer,97,76,91,76,89,60,85,82.0
+353,Ryan,Hull,ryan.hull.353@gslingacademy.com,male,false,1,true,14,Unknown,95,98,98,83,77,93,83,89.57
+355,Joshua,Smith,joshua.smith.355@gslingacademy.com,male,false,5,false,10,Construction Engineer,86,91,96,60,91,73,88,83.57
+359,Diana,Griffin,diana.griffin.359@gslingacademy.com,female,false,2,false,14,Government Officer,80,94,97,83,84,77,79,84.86
+360,Gary,Gray,gary.gray.360@gslingacademy.com,male,false,7,true,21,Construction Engineer,91,76,96,77,99,64,83,83.71
+361,Kimberly,Torres,kimberly.torres.361@gslingacademy.com,female,false,2,false,32,Software Engineer,91,87,88,82,95,70,87,85.71
+362,Jeffrey,Booker,jeffrey.booker.362@gslingacademy.com,male,false,0,false,30,Software Engineer,100,86,81,100,66,98,97,89.71
+363,Nicole,Buchanan,nicole.buchanan.363@gslingacademy.com,female,false,3,false,13,Teacher,92,79,71,65,99,91,98,85.0
+364,Kristin,Johnson,kristin.johnson.364@gslingacademy.com,female,false,7,false,33,Banker,89,76,95,83,84,96,61,83.43
+365,Emily,Bell,emily.bell.365@gslingacademy.com,female,false,3,false,15,Accountant,93,92,92,76,49,93,75,81.43
+373,Julie,Yates,julie.yates.373@gslingacademy.com,female,false,2,false,4,Business Owner,73,95,54,94,99,58,94,81.0
+376,Chelsea,Mitchell,chelsea.mitchell.376@gslingacademy.com,female,false,2,false,29,Writer,77,87,65,91,71,90,90,81.57
+377,Patrick,Everett,patrick.everett.377@gslingacademy.com,male,false,3,false,32,Unknown,99,94,94,62,68,79,68,80.57
+379,Casey,Galvan,casey.galvan.379@gslingacademy.com,male,false,1,false,25,Lawyer,95,89,96,89,60,99,93,88.71
+380,Eric,Moran,eric.moran.380@gslingacademy.com,male,false,7,true,4,Unknown,94,79,92,100,93,63,98,88.43
+386,Gene,Woodward,gene.woodward.386@gslingacademy.com,male,false,4,true,23,Writer,77,94,97,77,63,98,98,86.29
+387,Patricia,Watson,patricia.watson.387@gslingacademy.com,female,false,0,false,42,Doctor,91,87,93,85,98,85,95,90.57
+388,John,Carey,john.carey.388@gslingacademy.com,male,false,1,false,30,Scientist,83,98,100,93,100,77,76,89.57
+390,Jamie,Suarez,jamie.suarez.390@gslingacademy.com,female,true,3,true,17,Software Engineer,86,96,68,71,86,94,89,84.29
+391,Steven,Frazier,steven.frazier.391@gslingacademy.com,male,false,2,false,48,Doctor,86,88,89,89,98,89,96,90.71
+393,Cheryl,Arias,cheryl.arias.393@gslingacademy.com,female,false,6,false,31,Writer,62,81,80,88,78,94,85,81.14
+396,Courtney,Rodriguez,courtney.rodriguez.396@gslingacademy.com,female,false,1,false,24,Lawyer,99,97,68,85,86,85,73,84.71
+398,Francisco,Reilly,francisco.reilly.398@gslingacademy.com,male,false,0,false,32,Software Engineer,85,97,88,61,80,80,84,82.14
+400,Darrell,Williams,darrell.williams.400@gslingacademy.com,male,false,4,false,32,Software Engineer,85,87,91,63,95,88,62,81.57
+401,Andrew,Smith,andrew.smith.401@gslingacademy.com,male,false,3,false,16,Stock Investor,99,86,90,100,96,77,60,86.86
+402,Teresa,Stafford,teresa.stafford.402@gslingacademy.com,female,false,1,false,20,Banker,84,92,63,91,89,92,76,83.86
+404,Douglas,Irwin,douglas.irwin.404@gslingacademy.com,male,false,7,false,30,Software Engineer,100,79,92,92,67,68,72,81.43
+409,Evan,Holmes,evan.holmes.409@gslingacademy.com,male,false,4,true,23,Software Engineer,100,77,75,74,80,94,74,82.0
+410,Cynthia,Baker,cynthia.baker.410@gslingacademy.com,female,false,6,false,21,Software Engineer,88,84,87,97,94,87,85,88.86
+411,Sandra,Melendez,sandra.melendez.411@gslingacademy.com,female,false,3,false,27,Software Engineer,96,76,98,89,93,85,75,87.43
+412,Claudia,Munoz,claudia.munoz.412@gslingacademy.com,female,false,5,false,14,Software Engineer,92,66,96,71,87,89,61,80.29
+413,Christopher,Nguyen,christopher.nguyen.413@gslingacademy.com,male,false,2,true,37,Doctor,87,93,99,100,97,92,90,94.0
+416,Rhonda,Bradley,rhonda.bradley.416@gslingacademy.com,female,false,3,false,16,Banker,78,89,68,63,81,92,97,81.14
+419,Austin,Bass,austin.bass.419@gslingacademy.com,male,false,3,true,24,Software Engineer,86,99,95,94,92,90,77,90.43
+420,Jennifer,West,jennifer.west.420@gslingacademy.com,female,false,2,false,35,Writer,92,97,100,91,95,90,95,94.29
+424,Jeffrey,Young,jeffrey.young.424@gslingacademy.com,male,false,5,false,23,Software Engineer,93,96,80,64,91,68,71,80.43
+425,Jason,Hernandez,jason.hernandez.425@gslingacademy.com,male,false,6,false,19,Unknown,90,79,90,73,76,68,95,81.57
+426,Christopher,Hamilton,christopher.hamilton.426@gslingacademy.com,male,false,3,false,33,Doctor,99,68,100,95,95,88,83,89.71
+429,Jennifer,Kemp,jennifer.kemp.429@gslingacademy.com,female,false,1,false,34,Lawyer,98,93,67,74,81,87,76,82.29
+430,David,Harris,david.harris.430@gslingacademy.com,male,false,5,false,33,Scientist,94,99,83,94,93,95,93,93.0
+431,Cheryl,Snyder,cheryl.snyder.431@gslingacademy.com,female,false,7,false,7,Stock Investor,92,89,79,76,86,61,81,80.57
+432,Nathan,Armstrong,nathan.armstrong.432@gslingacademy.com,male,false,2,false,18,Software Engineer,100,96,74,61,87,94,60,81.71
+435,Clinton,Martin,clinton.martin.435@gslingacademy.com,male,true,2,false,22,Software Engineer,89,83,89,91,94,93,69,86.86
+436,Adriana,Sandoval,adriana.sandoval.436@gslingacademy.com,female,false,5,false,28,Stock Investor,88,90,93,81,88,90,74,86.29
+439,Andrew,Green,andrew.green.439@gslingacademy.com,male,false,3,false,24,Doctor,80,60,100,99,98,75,94,86.57
+440,Rodney,Bennett,rodney.bennett.440@gslingacademy.com,male,false,2,false,15,Construction Engineer,92,63,91,65,69,94,98,81.71
+441,Megan,Moyer,megan.moyer.441@gslingacademy.com,female,true,2,false,1,Artist,82,95,68,64,97,99,60,80.71
+442,Mathew,Burns,mathew.burns.442@gslingacademy.com,male,false,1,false,8,Stock Investor,84,74,74,75,99,99,85,84.29
+444,James,Glover,james.glover.444@gslingacademy.com,male,false,4,false,33,Software Engineer,99,87,98,76,65,94,67,83.71
+446,Rhonda,Hall,rhonda.hall.446@gslingacademy.com,female,true,9,false,4,Business Owner,56,90,95,59,91,77,99,81.0
+449,Jessica,Mendoza,jessica.mendoza.449@gslingacademy.com,female,false,1,false,21,Software Engineer,90,96,73,89,93,87,96,89.14
+450,Susan,Brown,susan.brown.450@gslingacademy.com,female,false,3,false,29,Lawyer,94,82,81,90,76,97,86,86.57
+452,Ryan,Cruz,ryan.cruz.452@gslingacademy.com,male,false,1,false,24,Accountant,89,67,68,93,98,75,88,82.57
+453,Nicholas,Johnson,nicholas.johnson.453@gslingacademy.com,male,false,7,false,30,Doctor,88,98,87,85,96,77,96,89.57
+454,Joseph,Schmidt,joseph.schmidt.454@gslingacademy.com,male,false,1,false,25,Stock Investor,76,94,90,75,92,86,87,85.71
+455,Daniel,Brown,daniel.brown.455@gslingacademy.com,male,false,1,false,1,Designer,88,78,84,96,92,99,97,90.57
+459,Crystal,Nguyen,crystal.nguyen.459@gslingacademy.com,female,false,1,false,1,Artist,95,73,79,81,82,69,100,82.71
+460,Susan,Perez,susan.perez.460@gslingacademy.com,female,false,2,false,32,Designer,72,72,68,81,95,90,99,82.43
+461,Brenda,Powers,brenda.powers.461@gslingacademy.com,female,false,1,true,4,Real Estate Developer,95,76,70,89,88,87,62,81.0
+462,Samuel,Thompson,samuel.thompson.462@gslingacademy.com,male,false,4,false,28,Software Engineer,91,97,86,77,83,79,62,82.14
+463,Taylor,Nelson,taylor.nelson.463@gslingacademy.com,female,false,3,true,32,Lawyer,79,81,63,79,96,96,89,83.29
+464,Kimberly,West,kimberly.west.464@gslingacademy.com,female,false,1,false,33,Doctor,80,71,94,92,92,60,78,81.0
+467,Richard,Anderson,richard.anderson.467@gslingacademy.com,male,false,5,false,17,Construction Engineer,83,95,86,80,64,66,97,81.57
+468,Antonio,Flores,antonio.flores.468@gslingacademy.com,male,false,2,false,23,Doctor,84,84,80,97,87,97,91,88.57
+469,Margaret,Mullins,margaret.mullins.469@gslingacademy.com,female,false,0,false,29,Software Engineer,85,82,81,85,72,90,71,80.86
+470,Michael,Ball,michael.ball.470@gslingacademy.com,male,false,2,false,19,Software Engineer,91,85,96,83,74,87,74,84.29
+472,Stephanie,Clark,stephanie.clark.472@gslingacademy.com,female,false,7,false,7,Real Estate Developer,97,93,99,98,96,79,88,92.86
+474,Marco,Clark,marco.clark.474@gslingacademy.com,male,false,6,false,22,Doctor,92,98,90,82,86,86,89,89.0
+476,Christina,Patterson,christina.patterson.476@gslingacademy.com,female,false,3,false,29,Lawyer,78,90,69,100,90,91,90,86.86
+480,Manuel,Barrett,manuel.barrett.480@gslingacademy.com,male,false,3,true,10,Unknown,100,98,71,100,71,92,63,85.0
+484,Julie,Zamora,julie.zamora.484@gslingacademy.com,female,false,6,true,1,Unknown,76,82,93,98,98,60,65,81.71
+487,Whitney,Miller,whitney.miller.487@gslingacademy.com,female,false,3,false,21,Unknown,97,89,94,91,95,70,75,87.29
+489,Angela,Allen,angela.allen.489@gslingacademy.com,female,true,10,false,5,Business Owner,97,93,64,74,94,74,76,81.71
+493,Tammy,Fields,tammy.fields.493@gslingacademy.com,female,false,5,true,24,Banker,100,96,97,64,76,77,61,81.57
+494,Steven,Pennington,steven.pennington.494@gslingacademy.com,male,false,4,false,46,Doctor,92,98,99,86,100,86,87,92.57
+495,Matthew,Chavez,matthew.chavez.495@gslingacademy.com,male,false,3,false,31,Writer,88,98,65,68,99,94,79,84.43
+498,Thomas,Schroeder,thomas.schroeder.498@gslingacademy.com,male,false,2,false,19,Accountant,79,93,72,97,69,78,87,82.14
+500,Katelyn,Moses,katelyn.moses.500@gslingacademy.com,female,false,3,false,24,Accountant,79,96,78,90,94,76,88,85.86
+501,Corey,Davis,corey.davis.501@gslingacademy.com,male,false,1,false,21,Stock Investor,98,99,72,100,94,77,84,89.14
+502,Susan,Klein,susan.klein.502@gslingacademy.com,female,true,8,true,0,Business Owner,93,99,81,67,87,76,60,80.43
+503,John,Martinez,john.martinez.503@gslingacademy.com,male,false,4,false,30,Banker,91,79,78,95,86,89,100,88.29
+505,Tamara,Olson,tamara.olson.505@gslingacademy.com,female,false,8,false,15,Unknown,81,80,85,93,68,75,90,81.71
+506,Sara,Frazier,sara.frazier.506@gslingacademy.com,female,false,6,false,15,Government Officer,97,94,94,83,91,65,96,88.57
+507,Morgan,Moore,morgan.moore.507@gslingacademy.com,female,false,3,true,4,Game Developer,90,95,89,93,92,99,88,92.29
+509,Paul,Hale,paul.hale.509@gslingacademy.com,male,false,5,false,33,Construction Engineer,82,92,95,61,84,81,82,82.43
+510,Dale,Martinez,dale.martinez.510@gslingacademy.com,male,false,7,false,25,Software Engineer,91,94,89,74,60,77,77,80.29
+513,Emily,Jordan,emily.jordan.513@gslingacademy.com,female,false,3,false,49,Doctor,85,96,99,94,95,92,95,93.71
+515,Andrew,Best,andrew.best.515@gslingacademy.com,male,true,4,false,28,Construction Engineer,83,79,92,69,85,71,95,82.0
+516,Holly,Burns,holly.burns.516@gslingacademy.com,female,false,2,false,44,Doctor,96,88,100,95,85,94,93,93.0
+517,Alicia,Rodriguez,alicia.rodriguez.517@gslingacademy.com,female,false,1,false,14,Software Engineer,85,87,78,72,91,88,93,84.86
+519,Todd,Griffith,todd.griffith.519@gslingacademy.com,male,false,6,false,22,Software Engineer,97,92,87,61,75,62,94,81.14
+520,Melinda,Payne,melinda.payne.520@gslingacademy.com,female,false,2,false,11,Teacher,95,69,91,97,89,84,66,84.43
+523,Angela,Joyce,angela.joyce.523@gslingacademy.com,female,false,5,false,28,Banker,92,100,100,98,83,75,72,88.57
+525,Michael,Mercer,michael.mercer.525@gslingacademy.com,male,false,5,false,22,Banker,97,87,90,70,96,75,93,86.86
+526,Erin,Miller,erin.miller.526@gslingacademy.com,female,true,8,false,3,Business Owner,92,96,77,95,63,57,90,81.43
+527,Robert,Heath,robert.heath.527@gslingacademy.com,male,false,2,false,25,Unknown,72,91,68,79,98,71,89,81.14
+529,Diana,Jones,diana.jones.529@gslingacademy.com,female,false,7,false,37,Doctor,97,96,93,94,91,96,87,93.43
+531,Christina,Garrett,christina.garrett.531@gslingacademy.com,female,false,3,false,30,Scientist,77,76,90,95,94,99,94,89.29
+532,Daniel,Jackson,daniel.jackson.532@gslingacademy.com,male,false,1,false,19,Stock Investor,91,89,66,69,100,88,79,83.14
+537,Michelle,Roth,michelle.roth.537@gslingacademy.com,female,false,0,false,17,Software Engineer,99,69,85,91,77,88,75,83.43
+538,Christopher,Murphy,christopher.murphy.538@gslingacademy.com,male,false,2,false,26,Lawyer,98,88,76,72,92,81,89,85.14
+540,Lauren,Harrington,lauren.harrington.540@gslingacademy.com,female,false,6,true,16,Software Engineer,88,96,90,92,68,97,73,86.29
+542,Scott,Weaver,scott.weaver.542@gslingacademy.com,male,false,2,false,35,Construction Engineer,96,90,91,95,99,95,99,95.0
+543,Monica,Williams,monica.williams.543@gslingacademy.com,female,false,0,false,17,Accountant,81,95,99,65,56,79,98,81.86
+544,Kathryn,Hampton,kathryn.hampton.544@gslingacademy.com,female,false,9,false,3,Business Owner,94,92,63,84,79,66,96,82.0
+545,Christina,Shields,christina.shields.545@gslingacademy.com,female,true,3,false,47,Doctor,94,87,98,90,92,88,100,92.71
+546,Andrew,Thomas,andrew.thomas.546@gslingacademy.com,male,false,0,false,29,Lawyer,98,87,75,63,85,88,75,81.57
+548,Christopher,Peterson,christopher.peterson.548@gslingacademy.com,male,false,3,true,12,Designer,66,89,65,99,84,84,86,81.86
+549,Eric,Murray,eric.murray.549@gslingacademy.com,male,false,2,false,35,Doctor,94,99,97,94,85,97,97,94.71
+550,Kristina,Watson,kristina.watson.550@gslingacademy.com,female,true,0,false,3,Game Developer,83,90,93,89,64,63,82,80.57
+551,Greg,Martin,greg.martin.551@gslingacademy.com,male,true,8,false,2,Business Owner,92,54,50,88,90,91,95,80.0
+552,Paul,Shaffer,paul.shaffer.552@gslingacademy.com,male,false,10,false,35,Software Engineer,93,100,90,94,97,98,98,95.71
+553,Alexander,Daniel,alexander.daniel.553@gslingacademy.com,male,true,1,false,7,Government Officer,69,92,84,98,98,83,87,87.29
+555,Chelsea,Clark,chelsea.clark.555@gslingacademy.com,female,false,1,false,3,Stock Investor,100,92,95,90,67,81,66,84.43
+556,Justin,Douglas,justin.douglas.556@gslingacademy.com,male,false,2,false,35,Unknown,96,92,98,100,94,93,86,94.14
+557,Charles,Reid,charles.reid.557@gslingacademy.com,male,false,3,true,28,Lawyer,76,87,99,69,89,93,85,85.43
+562,Theodore,Williams,theodore.williams.562@gslingacademy.com,male,false,3,false,30,Unknown,96,89,73,75,99,89,71,84.57
+564,Alexandra,Day,alexandra.day.564@gslingacademy.com,female,false,2,false,34,Software Engineer,87,83,75,73,92,91,71,81.71
+566,Sherry,Brown,sherry.brown.566@gslingacademy.com,female,false,10,true,3,Artist,87,82,88,100,73,96,75,85.86
+567,Douglas,Clark,douglas.clark.567@gslingacademy.com,male,false,2,false,30,Software Engineer,95,97,88,77,96,96,74,89.0
+568,Alex,Farmer,alex.farmer.568@gslingacademy.com,male,true,3,true,15,Construction Engineer,85,96,82,64,82,94,81,83.43
+570,Wayne,Trevino,wayne.trevino.570@gslingacademy.com,male,false,3,true,6,Government Officer,84,100,92,82,85,70,69,83.14
+571,Pamela,Horne,pamela.horne.571@gslingacademy.com,female,false,7,true,1,Game Developer,83,88,90,100,71,98,96,89.43
+573,Carlos,Ramirez,carlos.ramirez.573@gslingacademy.com,male,false,1,false,30,Banker,75,92,72,88,92,77,84,82.86
+576,Rita,Cochran,rita.cochran.576@gslingacademy.com,female,false,1,false,5,Artist,72,91,78,97,86,93,77,84.86
+577,Joseph,Gregory,joseph.gregory.577@gslingacademy.com,male,false,4,false,4,Government Officer,78,98,76,68,86,91,82,82.71
+578,Alexandra,Robinson,alexandra.robinson.578@gslingacademy.com,female,false,1,false,47,Doctor,85,87,92,96,92,90,88,90.0
+581,Christina,Guerrero,christina.guerrero.581@gslingacademy.com,female,false,5,true,32,Scientist,93,75,83,99,100,91,74,87.86
+582,Jessica,Hutchinson,jessica.hutchinson.582@gslingacademy.com,female,false,2,false,31,Banker,89,91,85,69,76,92,94,85.14
+585,Gary,Rivera,gary.rivera.585@gslingacademy.com,male,false,6,false,34,Lawyer,89,89,85,74,78,87,82,83.43
+588,Bryan,Lee,bryan.lee.588@gslingacademy.com,male,false,3,false,46,Doctor,96,89,91,90,90,91,99,92.29
+589,Melanie,Bridges,melanie.bridges.589@gslingacademy.com,female,false,6,false,48,Doctor,95,90,85,90,96,89,96,91.57
+590,Eric,Bowers,eric.bowers.590@gslingacademy.com,male,true,1,false,46,Doctor,96,85,90,95,100,96,88,92.86
+591,Meredith,Reed,meredith.reed.591@gslingacademy.com,female,true,3,false,28,Unknown,95,80,64,97,85,94,60,82.14
+592,David,Brown,david.brown.592@gslingacademy.com,male,true,4,false,2,Unknown,80,62,84,95,71,85,87,80.57
+593,William,Johns,william.johns.593@gslingacademy.com,male,true,0,false,32,Stock Investor,86,70,73,85,67,91,98,81.43
+595,Wendy,Warner,wendy.warner.595@gslingacademy.com,female,false,4,false,31,Lawyer,80,93,93,94,81,81,78,85.71
+596,Timothy,Powell,timothy.powell.596@gslingacademy.com,male,false,4,true,1,Artist,79,97,100,94,65,62,76,81.86
+598,Jeremy,Brown,jeremy.brown.598@gslingacademy.com,male,false,2,true,8,Real Estate Developer,58,84,95,66,99,91,70,80.43
+600,Lindsay,Morales,lindsay.morales.600@gslingacademy.com,female,false,1,false,23,Doctor,96,91,97,84,89,82,75,87.71
+601,Gary,Patel,gary.patel.601@gslingacademy.com,male,false,1,false,28,Lawyer,91,88,98,89,75,91,92,89.14
+603,Susan,Lynch,susan.lynch.603@gslingacademy.com,female,false,0,false,5,Artist,87,91,93,92,97,95,99,93.43
+606,Kelly,Schwartz,kelly.schwartz.606@gslingacademy.com,female,false,4,true,33,Lawyer,84,89,74,79,86,93,95,85.71
+607,Brittany,Orozco,brittany.orozco.607@gslingacademy.com,female,false,4,true,34,Lawyer,87,94,74,84,77,82,85,83.29
+610,William,Smith,william.smith.610@gslingacademy.com,male,false,3,false,25,Lawyer,77,80,88,84,84,92,82,83.86
+611,Courtney,Patterson,courtney.patterson.611@gslingacademy.com,female,false,0,false,4,Stock Investor,86,82,90,69,66,93,94,82.86
+612,Kevin,Hess,kevin.hess.612@gslingacademy.com,male,false,0,false,4,Real Estate Developer,81,84,76,88,84,89,87,84.14
+613,Melissa,Higgins,melissa.higgins.613@gslingacademy.com,female,false,3,false,21,Software Engineer,91,90,92,78,67,86,71,82.14
+614,Elizabeth,Chavez,elizabeth.chavez.614@gslingacademy.com,female,false,7,false,4,Business Owner,72,99,61,67,95,98,89,83.0
+615,Mary,Taylor,mary.taylor.615@gslingacademy.com,female,false,3,false,24,Writer,80,70,80,96,72,99,65,80.29
+616,Joshua,Parker,joshua.parker.616@gslingacademy.com,male,false,2,false,16,Unknown,90,89,98,70,79,60,92,82.57
+618,Travis,Ross,travis.ross.618@gslingacademy.com,male,false,3,false,35,Software Engineer,93,85,89,93,90,91,88,89.86
+619,Kenneth,Buchanan,kenneth.buchanan.619@gslingacademy.com,male,false,2,false,24,Doctor,95,85,90,94,91,84,85,89.14
+620,Ryan,Clarke,ryan.clarke.620@gslingacademy.com,male,false,2,true,46,Doctor,86,93,89,90,100,86,93,91.0
+622,David,Madden,david.madden.622@gslingacademy.com,male,false,5,false,26,Unknown,90,75,67,85,64,95,96,81.71
+624,Judy,Mckenzie,judy.mckenzie.624@gslingacademy.com,female,true,5,false,17,Teacher,86,88,98,66,62,95,90,83.57
+626,Kyle,Williams,kyle.williams.626@gslingacademy.com,male,false,6,false,27,Lawyer,85,92,62,95,65,89,95,83.29
+630,Christine,Larson,christine.larson.630@gslingacademy.com,female,true,2,false,5,Real Estate Developer,52,66,98,83,92,82,91,80.57
+632,Elizabeth,Smith,elizabeth.smith.632@gslingacademy.com,female,false,2,true,4,Artist,83,89,99,100,73,86,88,88.29
+634,Lisa,Bean,lisa.bean.634@gslingacademy.com,female,false,1,false,11,Writer,98,72,99,84,60,95,93,85.86
+638,Alexander,Burnett,alexander.burnett.638@gslingacademy.com,male,false,5,false,2,Artist,98,99,64,88,72,87,99,86.71
+642,Bethany,French,bethany.french.642@gslingacademy.com,female,false,2,true,6,Unknown,99,77,88,60,93,61,96,82.0
+644,Patricia,Hall,patricia.hall.644@gslingacademy.com,female,false,7,false,26,Lawyer,80,90,85,89,85,80,68,82.43
+645,Ryan,Williams,ryan.williams.645@gslingacademy.com,male,false,7,false,0,Business Owner,82,74,92,50,77,98,100,81.86
+647,Michael,Vang,michael.vang.647@gslingacademy.com,male,false,4,false,20,Software Engineer,89,79,75,80,97,94,68,83.14
+648,April,Humphrey,april.humphrey.648@gslingacademy.com,female,false,0,false,23,Software Engineer,86,89,94,95,60,90,90,86.29
+649,Steven,Hancock,steven.hancock.649@gslingacademy.com,male,true,4,false,4,Business Owner,65,76,92,86,93,61,97,81.43
+650,Chelsea,Olson,chelsea.olson.650@gslingacademy.com,female,false,4,false,30,Banker,77,95,77,84,60,90,89,81.71
+653,Philip,Walker,philip.walker.653@gslingacademy.com,male,false,5,false,27,Lawyer,84,86,90,80,72,99,85,85.14
+655,Pamela,Henry,pamela.henry.655@gslingacademy.com,female,false,4,false,39,Doctor,97,95,94,90,86,85,95,91.71
+656,Nicole,Davidson,nicole.davidson.656@gslingacademy.com,female,false,7,true,29,Banker,77,88,63,87,71,93,84,80.43
+657,Jeffery,Parker,jeffery.parker.657@gslingacademy.com,male,false,0,true,27,Doctor,100,84,93,96,97,70,95,90.71
+659,Tara,Griffin,tara.griffin.659@gslingacademy.com,female,true,5,true,31,Banker,93,99,79,78,64,87,76,82.29
+661,Elizabeth,Maldonado,elizabeth.maldonado.661@gslingacademy.com,female,false,4,true,12,Banker,88,86,79,93,68,92,99,86.43
+662,Samuel,Anderson,samuel.anderson.662@gslingacademy.com,male,true,10,false,0,Business Owner,93,95,94,70,83,86,94,87.86
+663,Xavier,Johnson,xavier.johnson.663@gslingacademy.com,male,false,2,true,21,Construction Engineer,83,75,84,68,95,80,88,81.86
+664,Lauren,Cordova,lauren.cordova.664@gslingacademy.com,female,true,3,false,28,Lawyer,96,93,100,96,97,81,72,90.71
+665,Amanda,Hawkins,amanda.hawkins.665@gslingacademy.com,female,true,8,false,35,Accountant,87,88,93,88,96,85,94,90.14
+667,Phillip,Bennett,phillip.bennett.667@gslingacademy.com,male,false,1,false,28,Accountant,87,87,86,84,66,83,81,82.0
+670,Jose,Dominguez,jose.dominguez.670@gslingacademy.com,male,false,2,false,3,Real Estate Developer,64,70,98,82,100,72,78,80.57
+672,Katie,Davenport,katie.davenport.672@gslingacademy.com,female,false,2,false,26,Lawyer,77,96,86,84,90,85,91,87.0
+674,Jeremiah,Stanley,jeremiah.stanley.674@gslingacademy.com,male,false,2,false,24,Construction Engineer,100,89,90,96,72,90,86,89.0
+675,Isaac,Tucker,isaac.tucker.675@gslingacademy.com,male,false,5,true,22,Software Engineer,89,93,95,88,72,76,71,83.43
+677,Thomas,Nelson,thomas.nelson.677@gslingacademy.com,male,false,2,false,21,Unknown,100,77,74,61,81,96,96,83.57
+678,William,Kennedy,william.kennedy.678@gslingacademy.com,male,false,4,false,29,Lawyer,81,88,85,89,81,91,98,87.57
+680,Jeffrey,Price,jeffrey.price.680@gslingacademy.com,male,false,2,false,4,Designer,80,65,96,73,84,92,73,80.43
+681,Zachary,Burns,zachary.burns.681@gslingacademy.com,male,false,5,false,19,Accountant,79,88,83,84,78,72,79,80.43
+685,Kenneth,Clark,kenneth.clark.685@gslingacademy.com,male,false,1,true,27,Lawyer,86,97,72,90,95,99,76,87.86
+687,Vanessa,Martinez,vanessa.martinez.687@gslingacademy.com,female,false,0,false,35,Accountant,94,87,100,90,86,86,90,90.43
+688,Tara,Thomas,tara.thomas.688@gslingacademy.com,female,false,0,false,29,Doctor,88,71,87,85,100,78,78,83.86
+691,Michael,Hinton,michael.hinton.691@gslingacademy.com,male,false,1,true,29,Construction Engineer,84,66,99,80,71,88,89,82.43
+692,Alex,Shelton,alex.shelton.692@gslingacademy.com,male,false,0,true,17,Software Engineer,96,77,91,85,69,91,91,85.71
+696,Jackson,Olson,jackson.olson.696@gslingacademy.com,male,false,2,false,35,Construction Engineer,89,99,86,97,98,97,93,94.14
+697,Michael,Waters,michael.waters.697@gslingacademy.com,male,false,3,false,19,Construction Engineer,80,88,94,94,100,99,99,93.43
+699,James,Mcgee,james.mcgee.699@gslingacademy.com,male,false,9,false,14,Construction Engineer,99,74,98,69,69,64,96,81.29
+701,Gregory,Jones,gregory.jones.701@gslingacademy.com,male,false,6,false,18,Unknown,91,61,95,82,77,87,95,84.0
+702,Barbara,Petersen,barbara.petersen.702@gslingacademy.com,female,false,2,true,16,Writer,71,100,99,95,91,96,96,92.57
+706,Richard,Davis,richard.davis.706@gslingacademy.com,male,false,5,false,35,Accountant,92,88,87,98,96,85,96,91.71
+707,Anthony,Armstrong,anthony.armstrong.707@gslingacademy.com,male,false,2,false,11,Banker,96,87,99,65,98,79,93,88.14
+710,James,Carter,james.carter.710@gslingacademy.com,male,true,10,false,25,Banker,82,74,84,74,86,81,100,83.0
+712,Susan,Long,susan.long.712@gslingacademy.com,female,false,7,false,30,Doctor,93,73,97,89,88,63,70,81.86
+713,Sharon,Allen,sharon.allen.713@gslingacademy.com,female,false,3,false,17,Teacher,80,95,98,95,96,97,85,92.29
+715,Maria,Barker,maria.barker.715@gslingacademy.com,female,true,2,false,10,Government Officer,94,71,83,76,99,95,94,87.43
+717,Michael,Walsh,michael.walsh.717@gslingacademy.com,male,false,3,false,16,Software Engineer,98,89,75,68,87,69,96,83.14
+719,Kelly,Morris,kelly.morris.719@gslingacademy.com,female,false,3,false,35,Software Engineer,99,95,89,90,95,98,99,95.0
+720,Ryan,Brown,ryan.brown.720@gslingacademy.com,male,false,1,false,25,Stock Investor,97,67,86,95,65,91,76,82.43
+722,Mark,Brown,mark.brown.722@gslingacademy.com,male,false,2,true,35,Unknown,100,88,98,90,93,95,98,94.57
+724,Jake,Gonzalez,jake.gonzalez.724@gslingacademy.com,male,false,4,true,21,Banker,76,87,63,92,93,87,88,83.71
+725,Theresa,Gray,theresa.gray.725@gslingacademy.com,female,false,2,false,3,Designer,100,68,80,75,85,82,85,82.14
+726,Ashley,Ayers,ashley.ayers.726@gslingacademy.com,female,false,1,false,1,Real Estate Developer,77,99,99,76,70,80,90,84.43
+727,Ann,Mccann,ann.mccann.727@gslingacademy.com,female,false,1,false,32,Software Engineer,85,86,84,81,92,84,93,86.43
+728,Curtis,Bennett,curtis.bennett.728@gslingacademy.com,male,false,6,true,25,Lawyer,70,83,63,86,97,88,79,80.86
+729,Debra,Gutierrez,debra.gutierrez.729@gslingacademy.com,female,false,9,false,26,Lawyer,76,83,90,68,96,94,87,84.86
+730,Linda,West,linda.west.730@gslingacademy.com,female,true,7,false,34,Lawyer,75,82,89,65,85,89,81,80.86
+731,Justin,Hughes,justin.hughes.731@gslingacademy.com,male,false,2,true,25,Stock Investor,97,65,96,87,87,95,100,89.57
+734,Austin,Dunn,austin.dunn.734@gslingacademy.com,male,false,1,false,25,Unknown,84,94,65,74,92,81,79,81.29
+735,Michael,Heath,michael.heath.735@gslingacademy.com,male,false,6,false,50,Doctor,94,87,99,99,86,86,85,90.86
+736,Beth,Acosta,beth.acosta.736@gslingacademy.com,female,false,7,false,15,Designer,80,91,100,87,87,94,100,91.29
+737,Tracie,Weeks,tracie.weeks.737@gslingacademy.com,female,false,0,false,34,Software Engineer,87,98,79,87,92,80,93,88.0
+738,Brandi,Ray,brandi.ray.738@gslingacademy.com,female,false,6,false,27,Stock Investor,93,94,87,92,99,93,88,92.29
+739,Carla,Brandt,carla.brandt.739@gslingacademy.com,female,false,1,false,5,Game Developer,87,69,96,61,72,78,99,80.29
+742,Breanna,Lee,breanna.lee.742@gslingacademy.com,female,false,2,true,31,Scientist,97,62,93,80,96,94,67,84.14
+744,William,Lester,william.lester.744@gslingacademy.com,male,true,1,false,5,Business Owner,97,79,96,94,59,83,64,81.71
+745,Joshua,Miller,joshua.miller.745@gslingacademy.com,male,false,3,false,35,Software Engineer,85,100,90,93,94,97,98,93.86
+746,Thomas,Stone,thomas.stone.746@gslingacademy.com,male,false,0,false,27,Unknown,68,95,66,65,89,84,100,81.0
+749,Ashley,Gutierrez,ashley.gutierrez.749@gslingacademy.com,female,false,10,false,34,Software Engineer,97,94,73,98,87,97,98,92.0
+752,Angela,Brown,angela.brown.752@gslingacademy.com,female,false,1,false,6,Designer,88,88,98,92,71,66,90,84.71
+753,Eric,Jones,eric.jones.753@gslingacademy.com,male,false,5,true,2,Artist,100,67,98,71,92,79,99,86.57
+754,Angel,Garner,angel.garner.754@gslingacademy.com,male,false,2,false,19,Software Engineer,93,74,88,92,77,89,96,87.0
+756,Nicole,Perry,nicole.perry.756@gslingacademy.com,female,false,2,false,13,Banker,82,67,94,88,86,89,98,86.29
+757,Annette,Wells,annette.wells.757@gslingacademy.com,female,true,8,false,3,Business Owner,41,76,94,93,79,84,96,80.43
+758,Ian,Scott,ian.scott.758@gslingacademy.com,male,false,2,false,21,Banker,94,74,74,89,67,93,96,83.86
+761,Raymond,Smith,raymond.smith.761@gslingacademy.com,male,false,3,false,23,Doctor,82,82,100,93,91,61,83,84.57
+762,Christopher,Ayala,christopher.ayala.762@gslingacademy.com,male,true,2,false,30,Software Engineer,96,79,93,92,92,71,87,87.14
+763,Jacqueline,Frazier,jacqueline.frazier.763@gslingacademy.com,female,false,1,false,13,Accountant,94,84,84,89,52,97,76,82.29
+765,Teresa,Lee,teresa.lee.765@gslingacademy.com,female,false,5,false,33,Software Engineer,87,98,97,70,80,67,82,83.0
+766,Michael,Aguirre,michael.aguirre.766@gslingacademy.com,male,false,2,false,21,Software Engineer,90,93,66,77,72,82,82,80.29
+767,April,Delgado,april.delgado.767@gslingacademy.com,female,false,7,false,31,Scientist,86,81,91,83,97,83,80,85.86
+770,William,Dean,william.dean.770@gslingacademy.com,male,true,0,false,30,Unknown,90,83,72,77,99,84,67,81.71
+773,Brian,David,brian.david.773@gslingacademy.com,male,false,2,false,29,Software Engineer,87,68,75,96,91,72,78,81.0
+775,Pamela,Rodgers,pamela.rodgers.775@gslingacademy.com,female,false,6,true,4,Game Developer,100,100,94,83,62,92,71,86.0
+778,Ebony,Shepherd,ebony.shepherd.778@gslingacademy.com,female,false,1,false,32,Lawyer,83,84,96,96,79,80,81,85.57
+780,Todd,Howard,todd.howard.780@gslingacademy.com,male,false,6,false,35,Unknown,91,96,100,95,100,94,95,95.86
+781,Julia,Richmond,julia.richmond.781@gslingacademy.com,female,false,8,false,2,Business Owner,71,69,95,83,90,93,89,84.29
+785,Peter,Yates,peter.yates.785@gslingacademy.com,male,false,3,false,42,Doctor,89,90,91,95,87,92,96,91.43
+786,Robert,Campbell,robert.campbell.786@gslingacademy.com,male,false,7,false,31,Banker,81,92,68,93,69,78,89,81.43
+787,Matthew,Conway,matthew.conway.787@gslingacademy.com,male,false,3,false,15,Accountant,77,84,86,97,90,83,92,87.0
+789,Brittney,Moon,brittney.moon.789@gslingacademy.com,female,false,5,false,10,Teacher,91,63,78,93,76,76,90,81.0
+790,Tracy,White,tracy.white.790@gslingacademy.com,female,false,5,false,40,Doctor,88,100,94,91,85,91,88,91.0
+791,Gregory,Welch,gregory.welch.791@gslingacademy.com,male,false,8,false,40,Doctor,94,88,99,92,98,85,95,93.0
+793,Kelly,Rivera,kelly.rivera.793@gslingacademy.com,female,false,2,false,22,Unknown,88,86,82,89,81,61,83,81.43
+795,Craig,Graham,craig.graham.795@gslingacademy.com,male,false,7,false,31,Lawyer,95,87,96,97,83,93,88,91.29
+796,Earl,Santana,earl.santana.796@gslingacademy.com,male,false,1,false,10,Government Officer,96,91,78,94,81,88,86,87.71
+797,Lisa,Mitchell,lisa.mitchell.797@gslingacademy.com,female,false,3,true,35,Banker,87,99,99,100,98,96,94,96.14
+798,Michael,Williams,michael.williams.798@gslingacademy.com,male,false,3,false,14,Banker,85,88,85,92,96,81,95,88.86
+799,Jerry,Jones,jerry.jones.799@gslingacademy.com,male,false,2,false,7,Government Officer,88,85,100,68,65,97,94,85.29
+801,Mary,Cox,mary.cox.801@gslingacademy.com,female,false,4,true,14,Teacher,67,100,77,85,73,95,86,83.29
+802,Jessica,Young,jessica.young.802@gslingacademy.com,female,false,1,true,29,Software Engineer,92,63,99,77,82,88,72,81.86
+804,Mary,Wyatt,mary.wyatt.804@gslingacademy.com,female,false,3,true,24,Software Engineer,86,75,96,62,81,91,84,82.14
+805,Maria,Mercer,maria.mercer.805@gslingacademy.com,female,false,3,true,27,Software Engineer,94,94,86,62,73,90,75,82.0
+809,Molly,Jackson,molly.jackson.809@gslingacademy.com,female,false,10,false,0,Business Owner,66,97,72,98,86,86,63,81.14
+810,Brianna,Gutierrez,brianna.gutierrez.810@gslingacademy.com,female,false,2,false,35,Scientist,99,96,100,95,90,95,88,94.71
+811,John,Henderson,john.henderson.811@gslingacademy.com,male,false,1,true,33,Unknown,97,76,99,85,98,62,97,87.71
+812,Steven,Martin,steven.martin.812@gslingacademy.com,male,false,5,true,11,Banker,81,71,76,95,99,85,71,82.57
+813,Tina,Bowers,tina.bowers.813@gslingacademy.com,female,false,9,false,10,Banker,95,88,62,85,82,94,73,82.71
+816,Jeffrey,Cox,jeffrey.cox.816@gslingacademy.com,male,false,5,false,34,Software Engineer,98,84,90,83,84,61,99,85.57
+818,Judy,Pugh,judy.pugh.818@gslingacademy.com,female,false,1,false,20,Software Engineer,87,99,92,85,62,69,67,80.14
+819,Henry,Craig,henry.craig.819@gslingacademy.com,male,false,1,false,3,Government Officer,73,74,94,76,97,86,85,83.57
+821,Rebecca,Mckay,rebecca.mckay.821@gslingacademy.com,female,false,1,false,27,Banker,88,82,90,94,99,78,65,85.14
+824,Alexis,Hall,alexis.hall.824@gslingacademy.com,female,false,5,false,9,Designer,70,88,100,91,98,68,81,85.14
+825,Ryan,Soto,ryan.soto.825@gslingacademy.com,male,false,7,false,14,Construction Engineer,84,100,99,94,84,86,63,87.14
+826,Brent,Clements,brent.clements.826@gslingacademy.com,male,false,8,false,25,Doctor,88,60,87,90,87,86,62,80.0
+830,Christopher,Jenkins,christopher.jenkins.830@gslingacademy.com,male,false,5,false,3,Designer,76,77,99,87,95,94,85,87.57
+831,Cassandra,Hodges,cassandra.hodges.831@gslingacademy.com,female,false,5,false,12,Designer,78,95,66,70,75,99,84,81.0
+833,Brittany,Collier,brittany.collier.833@gslingacademy.com,female,false,10,false,11,Government Officer,73,97,87,93,78,99,86,87.57
+835,Alexander,Fowler,alexander.fowler.835@gslingacademy.com,male,false,2,false,25,Unknown,82,84,93,70,99,66,80,82.0
+836,Andrew,Wong,andrew.wong.836@gslingacademy.com,male,false,1,false,33,Unknown,81,91,71,79,98,69,75,80.57
+837,Bobby,Valdez,bobby.valdez.837@gslingacademy.com,male,true,1,false,24,Unknown,97,80,67,71,75,96,100,83.71
+839,Andrew,Rodriguez,andrew.rodriguez.839@gslingacademy.com,male,true,6,false,0,Business Owner,81,77,92,97,62,65,92,80.86
+840,Melanie,Carter,melanie.carter.840@gslingacademy.com,female,false,2,false,3,Government Officer,99,69,71,84,96,84,69,81.71
+841,Randy,Lopez,randy.lopez.841@gslingacademy.com,male,false,2,false,26,Lawyer,97,100,87,90,96,86,93,92.71
+842,David,Cole,david.cole.842@gslingacademy.com,male,false,7,false,31,Construction Engineer,80,87,94,68,89,82,76,82.29
+843,Jennifer,Baxter,jennifer.baxter.843@gslingacademy.com,female,false,4,false,20,Software Engineer,88,62,91,83,97,83,63,81.0
+845,Stephanie,Bush,stephanie.bush.845@gslingacademy.com,female,false,10,true,15,Software Engineer,90,81,69,70,95,97,62,80.57
+847,Robert,Anderson,robert.anderson.847@gslingacademy.com,male,true,1,true,4,Business Owner,82,69,91,95,82,85,60,80.57
+848,Matthew,Cantu,matthew.cantu.848@gslingacademy.com,male,false,3,true,2,Real Estate Developer,90,74,88,97,88,73,66,82.29
+849,Heather,Johnson,heather.johnson.849@gslingacademy.com,female,false,5,false,32,Software Engineer,94,90,81,82,100,82,98,89.57
+851,Jessica,Williams,jessica.williams.851@gslingacademy.com,female,true,1,false,2,Game Developer,86,66,88,98,68,79,77,80.29
+852,Holly,Sanchez,holly.sanchez.852@gslingacademy.com,female,false,6,false,19,Banker,84,85,83,69,82,91,69,80.43
+853,James,Ray,james.ray.853@gslingacademy.com,male,false,4,false,12,Accountant,86,63,85,64,98,97,86,82.71
+855,Lisa,Brown,lisa.brown.855@gslingacademy.com,female,false,4,false,22,Accountant,87,94,72,93,44,92,83,80.71
+860,Deborah,Moore,deborah.moore.860@gslingacademy.com,female,false,2,false,8,Unknown,92,99,93,82,97,70,79,87.43
+862,Brian,Adams,brian.adams.862@gslingacademy.com,male,false,5,false,34,Scientist,92,81,84,84,84,66,74,80.71
+863,Anthony,Silva,anthony.silva.863@gslingacademy.com,male,false,3,false,0,Real Estate Developer,75,66,91,73,100,94,67,80.86
+865,Andre,Hoffman,andre.hoffman.865@gslingacademy.com,male,false,2,false,31,Lawyer,100,96,67,63,91,96,84,85.29
+866,Vanessa,Coleman,vanessa.coleman.866@gslingacademy.com,female,true,7,false,1,Business Owner,80,84,67,96,88,94,86,85.0
+867,Stephanie,Hernandez,stephanie.hernandez.867@gslingacademy.com,female,false,1,true,28,Lawyer,100,92,66,96,76,88,77,85.0
+874,David,Jones,david.jones.874@gslingacademy.com,male,false,5,false,24,Software Engineer,85,100,93,64,81,78,64,80.71
+876,Joseph,Jackson,joseph.jackson.876@gslingacademy.com,male,false,1,false,24,Software Engineer,92,63,87,92,81,78,74,81.0
+877,Adam,Edwards,adam.edwards.877@gslingacademy.com,male,false,5,false,3,Government Officer,90,89,95,73,79,98,68,84.57
+879,Melissa,Fry,melissa.fry.879@gslingacademy.com,female,false,5,false,42,Doctor,90,89,92,93,97,92,100,93.29
+880,Lori,Jacobson,lori.jacobson.880@gslingacademy.com,female,false,6,false,24,Accountant,87,87,86,91,90,75,79,85.0
+881,Jessica,Shannon,jessica.shannon.881@gslingacademy.com,female,false,1,false,0,Real Estate Developer,93,96,70,92,65,90,84,84.29
+882,Sharon,Ramirez,sharon.ramirez.882@gslingacademy.com,female,false,3,false,4,Real Estate Developer,75,91,68,86,81,72,89,80.29
+883,Nicole,Rice,nicole.rice.883@gslingacademy.com,female,false,3,false,25,Software Engineer,96,100,99,82,79,95,89,91.43
+885,Alexander,Mitchell,alexander.mitchell.885@gslingacademy.com,male,false,5,false,35,Lawyer,85,90,89,98,100,97,95,93.43
+886,Bryan,Grimes,bryan.grimes.886@gslingacademy.com,male,false,7,false,20,Software Engineer,93,61,65,77,97,90,90,81.86
+891,John,Castillo,john.castillo.891@gslingacademy.com,male,false,1,false,33,Software Engineer,90,64,91,93,86,91,97,87.43
+894,Elizabeth,Smith,elizabeth.smith.894@gslingacademy.com,female,false,1,false,13,Banker,82,87,98,73,74,89,66,81.29
+896,Joseph,Harper,joseph.harper.896@gslingacademy.com,male,false,1,true,12,Government Officer,95,96,66,68,90,91,99,86.43
+897,Ryan,Salazar,ryan.salazar.897@gslingacademy.com,male,false,4,true,8,Real Estate Developer,81,90,71,97,81,86,73,82.71
+898,Brenda,Davis,brenda.davis.898@gslingacademy.com,female,false,2,false,8,Teacher,62,69,99,95,73,79,83,80.0
+899,Chad,Taylor,chad.taylor.899@gslingacademy.com,male,false,5,false,8,Real Estate Developer,95,92,89,64,77,80,66,80.43
+901,Pamela,Edwards,pamela.edwards.901@gslingacademy.com,female,false,5,false,14,Designer,96,67,88,82,90,74,96,84.71
+904,Kevin,Ryan,kevin.ryan.904@gslingacademy.com,male,false,4,false,29,Unknown,74,95,82,61,70,88,92,80.29
+908,Jessica,Wong,jessica.wong.908@gslingacademy.com,female,false,7,false,1,Business Owner,84,83,71,98,93,95,99,89.0
+909,Ruben,Meyer,ruben.meyer.909@gslingacademy.com,male,false,8,true,12,Stock Investor,100,84,73,96,97,85,63,85.43
+910,Megan,Alexander,megan.alexander.910@gslingacademy.com,female,false,3,false,27,Software Engineer,90,91,88,95,98,99,71,90.29
+911,Jennifer,Gonzalez,jennifer.gonzalez.911@gslingacademy.com,female,false,4,true,12,Banker,97,77,66,93,99,78,91,85.86
+912,Carl,Ferguson,carl.ferguson.912@gslingacademy.com,male,false,3,false,21,Banker,77,93,69,75,88,81,89,81.71
+916,Regina,Spencer,regina.spencer.916@gslingacademy.com,female,false,1,false,31,Lawyer,86,85,66,94,62,86,92,81.57
+917,Lee,Campbell,lee.campbell.917@gslingacademy.com,male,false,9,false,31,Scientist,92,74,95,97,87,78,68,84.43
+919,Dorothy,Mitchell,dorothy.mitchell.919@gslingacademy.com,female,false,8,false,16,Software Engineer,92,81,71,97,96,72,63,81.71
+922,John,Riley,john.riley.922@gslingacademy.com,male,false,1,false,46,Doctor,91,85,98,96,98,96,93,93.86
+924,Ann,Evans,ann.evans.924@gslingacademy.com,female,false,2,false,2,Real Estate Developer,98,73,85,78,61,74,96,80.71
+926,Nicole,Bell,nicole.bell.926@gslingacademy.com,female,false,3,false,9,Teacher,66,64,82,82,72,96,100,80.29
+930,Luis,Frank,luis.frank.930@gslingacademy.com,male,false,4,false,34,Software Engineer,100,97,74,74,82,75,69,81.57
+931,Timothy,Booth,timothy.booth.931@gslingacademy.com,male,false,2,false,34,Unknown,93,70,74,78,94,75,96,82.86
+932,Michael,Moon,michael.moon.932@gslingacademy.com,male,false,5,false,32,Software Engineer,98,86,82,72,79,93,94,86.29
+933,Rachel,Hall,rachel.hall.933@gslingacademy.com,female,true,4,false,23,Software Engineer,90,95,73,81,81,62,81,80.43
+934,Thomas,Nguyen,thomas.nguyen.934@gslingacademy.com,male,false,2,true,20,Software Engineer,90,77,86,91,76,78,62,80.0
+938,William,Kelly,william.kelly.938@gslingacademy.com,male,false,1,false,30,Software Engineer,91,90,88,92,75,98,91,89.29
+939,Harry,Hunter,harry.hunter.939@gslingacademy.com,male,false,3,true,15,Accountant,98,72,87,74,100,84,85,85.71
+943,Patrick,West,patrick.west.943@gslingacademy.com,male,false,3,false,15,Banker,89,76,84,93,64,86,95,83.86
+945,Jennifer,Torres,jennifer.torres.945@gslingacademy.com,female,false,6,false,14,Software Engineer,91,61,100,88,73,84,100,85.29
+946,Daniel,Smith,daniel.smith.946@gslingacademy.com,male,false,1,false,5,Business Owner,55,58,96,88,99,98,71,80.71
+947,Catherine,Boyle,catherine.boyle.947@gslingacademy.com,female,false,5,false,0,Real Estate Developer,93,88,76,73,67,88,76,80.14
+951,Danielle,Martinez,danielle.martinez.951@gslingacademy.com,female,false,7,false,28,Doctor,93,84,85,94,95,74,83,86.86
+953,Megan,Whitaker,megan.whitaker.953@gslingacademy.com,female,false,0,false,35,Software Engineer,87,89,91,89,93,92,95,90.86
+954,Melissa,Richard,melissa.richard.954@gslingacademy.com,female,false,1,false,12,Banker,83,69,93,60,98,83,88,82.0
+955,Richard,Small,richard.small.955@gslingacademy.com,male,true,3,false,32,Stock Investor,95,75,87,67,96,86,85,84.43
+957,Madison,Callahan,madison.callahan.957@gslingacademy.com,female,false,4,false,25,Unknown,87,68,84,92,96,88,60,82.14
+958,Connor,Olson,connor.olson.958@gslingacademy.com,male,false,10,false,11,Unknown,94,92,76,74,65,96,87,83.43
+959,Hunter,Allen,hunter.allen.959@gslingacademy.com,male,false,3,false,2,Game Developer,82,77,95,81,83,73,76,81.0
+960,Shannon,Johnson,shannon.johnson.960@gslingacademy.com,female,false,2,false,24,Banker,90,98,89,78,74,93,65,83.86
+961,Samantha,Alexander,samantha.alexander.961@gslingacademy.com,female,false,4,false,16,Accountant,100,68,62,76,72,94,89,80.14
+962,Justin,Lester,justin.lester.962@gslingacademy.com,male,false,7,true,1,Artist,98,85,75,66,73,88,85,81.43
+964,Shelia,Rogers,shelia.rogers.964@gslingacademy.com,female,false,1,false,35,Writer,89,91,96,100,95,93,86,92.86
+965,Laura,Walker,laura.walker.965@gslingacademy.com,female,false,0,false,5,Unknown,96,67,74,90,75,95,83,82.86
+967,Beth,Bonilla,beth.bonilla.967@gslingacademy.com,female,false,2,false,26,Unknown,64,65,97,96,80,80,78,80.0
+968,Ray,Padilla,ray.padilla.968@gslingacademy.com,male,false,3,false,41,Doctor,89,89,100,96,96,85,92,92.43
+969,Jennifer,Cummings,jennifer.cummings.969@gslingacademy.com,female,false,2,true,6,Unknown,97,78,99,88,69,98,60,84.14
+970,Daniel,Peterson,daniel.peterson.970@gslingacademy.com,male,false,3,false,35,Software Engineer,91,97,87,93,94,90,88,91.43
+971,Andrew,Miller,andrew.miller.971@gslingacademy.com,male,false,0,true,30,Construction Engineer,96,98,99,65,95,76,68,85.29
+972,Scott,Jacobson,scott.jacobson.972@gslingacademy.com,male,false,2,true,12,Banker,81,68,97,86,90,78,80,82.86
+975,Melissa,Gonzales,melissa.gonzales.975@gslingacademy.com,female,true,2,false,0,Artist,100,95,60,89,77,89,67,82.43
+977,Pamela,Flores,pamela.flores.977@gslingacademy.com,female,false,1,true,20,Software Engineer,86,64,100,76,99,77,86,84.0
+978,Amanda,Hernandez,amanda.hernandez.978@gslingacademy.com,female,false,2,false,35,Scientist,85,87,90,88,87,97,100,90.57
+979,Gregory,Schaefer,gregory.schaefer.979@gslingacademy.com,male,false,2,false,26,Software Engineer,93,95,80,88,83,62,65,80.86
+980,Annette,Logan,annette.logan.980@gslingacademy.com,female,false,3,true,24,Unknown,80,66,77,81,99,99,83,83.57
+982,John,Baker,john.baker.982@gslingacademy.com,male,false,7,false,32,Construction Engineer,87,62,84,96,69,98,64,80.0
+983,Justin,Lynch,justin.lynch.983@gslingacademy.com,male,false,4,true,4,Real Estate Developer,97,85,96,61,97,79,70,83.57
+984,Daniel,Knight,daniel.knight.984@gslingacademy.com,male,false,3,false,34,Scientist,86,67,98,86,86,83,89,85.0
+986,Lance,Nelson,lance.nelson.986@gslingacademy.com,male,false,2,true,35,Unknown,91,94,97,97,100,88,99,95.14
+987,Katherine,Jacobson,katherine.jacobson.987@gslingacademy.com,female,false,5,false,23,Software Engineer,86,64,96,84,86,96,92,86.29
+989,Laura,Russell,laura.russell.989@gslingacademy.com,female,false,0,false,1,Game Developer,95,87,87,84,95,84,65,85.29
+990,Arthur,Harris,arthur.harris.990@gslingacademy.com,male,false,1,false,31,Banker,90,100,76,76,84,79,84,84.14
+992,David,Gonzales,david.gonzales.992@gslingacademy.com,male,false,6,false,3,Business Owner,81,92,72,91,67,71,88,80.29
+993,Charles,Thomas,charles.thomas.993@gslingacademy.com,male,true,2,false,18,Software Engineer,85,99,86,69,68,98,62,81.0
+994,Oscar,Gonzalez,oscar.gonzalez.994@gslingacademy.com,male,false,1,true,47,Doctor,94,90,95,85,98,91,96,92.71
+996,Eric,Davis,eric.davis.996@gslingacademy.com,male,true,1,true,32,Software Engineer,97,87,95,67,98,93,89,89.43
+997,Patrick,Martin,patrick.martin.997@gslingacademy.com,male,false,3,true,20,Accountant,100,79,72,98,87,76,76,84.0
+1002,Nicole,Williams,nicole.williams.1002@gslingacademy.com,female,false,10,true,9,Real Estate Developer,82,74,80,88,92,96,95,86.71
+1004,Tyler,Cabrera,tyler.cabrera.1004@gslingacademy.com,male,false,3,false,22,Software Engineer,93,90,73,94,81,84,74,84.14
+1005,Maureen,Jones,maureen.jones.1005@gslingacademy.com,female,false,9,false,3,Business Owner,91,95,88,89,58,81,69,81.57
+1006,Pamela,Green,pamela.green.1006@gslingacademy.com,female,false,3,false,33,Scientist,99,91,85,100,84,77,98,90.57
+1011,Brian,Griffin,brian.griffin.1011@gslingacademy.com,male,false,3,true,31,Lawyer,81,98,71,92,74,93,63,81.71
+1012,Dean,Lee,dean.lee.1012@gslingacademy.com,male,false,3,true,3,Game Developer,80,92,85,81,94,75,72,82.71
+1013,Denise,Rodriguez,denise.rodriguez.1013@gslingacademy.com,female,false,0,true,29,Banker,89,66,72,77,79,95,92,81.43
+1017,Joseph,Carpenter,joseph.carpenter.1017@gslingacademy.com,male,false,2,false,30,Software Engineer,90,69,91,84,65,86,93,82.57
+1020,Robert,Foley,robert.foley.1020@gslingacademy.com,male,false,1,false,31,Software Engineer,95,71,88,96,82,65,80,82.43
+1022,Walter,Herrera,walter.herrera.1022@gslingacademy.com,male,false,7,false,3,Game Developer,83,69,99,88,87,81,68,82.14
+1025,Mary,Garza,mary.garza.1025@gslingacademy.com,female,false,4,false,27,Accountant,97,87,65,90,66,84,75,80.57
+1029,Jill,Armstrong,jill.armstrong.1029@gslingacademy.com,female,false,7,false,7,Unknown,94,65,96,77,83,75,98,84.0
+1034,Joseph,Petersen,joseph.petersen.1034@gslingacademy.com,male,false,3,true,21,Unknown,89,100,89,65,91,83,61,82.57
+1035,Matthew,Potter,matthew.potter.1035@gslingacademy.com,male,true,5,false,24,Stock Investor,100,80,74,87,77,95,92,86.43
+1037,Samantha,Stewart,samantha.stewart.1037@gslingacademy.com,female,false,6,false,4,Government Officer,78,78,100,87,98,80,98,88.43
+1039,Sarah,Murphy,sarah.murphy.1039@gslingacademy.com,female,true,7,false,32,Writer,68,81,72,76,93,94,97,83.0
+1040,Derrick,Melton,derrick.melton.1040@gslingacademy.com,male,false,8,true,0,Artist,93,78,98,76,86,89,92,87.43
+1041,Donna,Horne,donna.horne.1041@gslingacademy.com,female,false,2,false,34,Scientist,100,64,95,83,83,94,83,86.0
+1042,Natasha,Butler,natasha.butler.1042@gslingacademy.com,female,false,5,false,28,Lawyer,85,99,64,78,63,95,91,82.14
+1043,David,Vasquez,david.vasquez.1043@gslingacademy.com,male,true,1,true,30,Doctor,80,93,82,89,94,95,70,86.14
+1044,Christopher,Lester,christopher.lester.1044@gslingacademy.com,male,false,8,false,31,Lawyer,97,80,60,98,86,83,75,82.71
+1045,Martin,Franco,martin.franco.1045@gslingacademy.com,male,false,3,true,33,Software Engineer,85,90,100,84,95,77,62,84.71
+1046,Katherine,Donaldson,katherine.donaldson.1046@gslingacademy.com,female,false,2,false,28,Banker,87,76,87,98,61,92,81,83.14
+1047,Harold,Daniels,harold.daniels.1047@gslingacademy.com,male,false,2,false,31,Banker,79,70,82,63,90,89,96,81.29
+1048,Michael,Anderson,michael.anderson.1048@gslingacademy.com,male,true,3,false,7,Government Officer,87,86,73,88,98,71,85,84.0
+1050,Wendy,Clark,wendy.clark.1050@gslingacademy.com,female,false,4,true,44,Doctor,89,99,93,99,87,89,98,93.43
+1051,Chelsea,Taylor,chelsea.taylor.1051@gslingacademy.com,female,true,0,false,13,Unknown,62,88,87,90,84,88,95,84.86
+1052,Jeffrey,Knight,jeffrey.knight.1052@gslingacademy.com,male,false,2,false,15,Banker,93,84,86,82,62,87,84,82.57
+1053,Katelyn,Watkins,katelyn.watkins.1053@gslingacademy.com,female,false,3,false,16,Accountant,75,97,97,83,74,74,74,82.0
+1055,Rebecca,Carpenter,rebecca.carpenter.1055@gslingacademy.com,female,false,1,false,28,Unknown,88,93,92,70,90,94,85,87.43
+1056,Ashley,Baker,ashley.baker.1056@gslingacademy.com,female,false,5,false,29,Lawyer,86,95,95,72,72,80,65,80.71
+1057,Lacey,Norris,lacey.norris.1057@gslingacademy.com,female,false,8,false,30,Lawyer,86,98,97,75,83,95,80,87.71
+1058,Angela,Moore,angela.moore.1058@gslingacademy.com,female,false,1,true,32,Software Engineer,99,95,88,68,91,62,75,82.57
+1059,Maria,Obrien,maria.obrien.1059@gslingacademy.com,female,false,0,false,19,Software Engineer,95,85,76,96,68,74,93,83.86
+1060,Rebecca,Larsen,rebecca.larsen.1060@gslingacademy.com,female,false,2,false,18,Software Engineer,92,72,61,93,86,97,79,82.86
+1061,Amanda,Rodriguez,amanda.rodriguez.1061@gslingacademy.com,female,false,5,false,23,Doctor,88,91,96,99,85,62,86,86.71
+1062,Patrick,Clark,patrick.clark.1062@gslingacademy.com,male,false,7,false,16,Banker,92,60,76,61,94,93,94,81.43
+1064,James,Acosta,james.acosta.1064@gslingacademy.com,male,true,1,false,35,Scientist,85,90,98,92,89,88,95,91.0
+1066,Donald,Contreras,donald.contreras.1066@gslingacademy.com,male,false,0,false,31,Unknown,60,88,75,94,87,82,79,80.71
+1068,Kenneth,Sparks,kenneth.sparks.1068@gslingacademy.com,male,false,3,false,24,Banker,99,77,82,60,88,91,93,84.29
+1075,Grant,Mason,grant.mason.1075@gslingacademy.com,male,false,1,true,35,Scientist,86,87,89,91,90,85,92,88.57
+1079,Robert,Barnett,robert.barnett.1079@gslingacademy.com,male,false,2,false,28,Software Engineer,99,84,75,81,91,87,63,82.86
+1080,Dean,Sims,dean.sims.1080@gslingacademy.com,male,false,4,false,19,Stock Investor,99,78,74,95,72,65,91,82.0
+1081,Jaime,Morrison,jaime.morrison.1081@gslingacademy.com,male,false,2,false,16,Software Engineer,88,71,82,98,91,73,74,82.43
+1083,Margaret,Smith,margaret.smith.1083@gslingacademy.com,female,true,5,false,4,Business Owner,90,99,87,81,90,80,92,88.43
+1084,Kyle,Garcia,kyle.garcia.1084@gslingacademy.com,male,false,9,false,34,Lawyer,91,88,79,60,82,96,83,82.71
+1085,Trevor,Stark,trevor.stark.1085@gslingacademy.com,male,true,3,false,31,Lawyer,86,92,66,66,100,99,91,85.71
+1087,Gabriela,Martinez,gabriela.martinez.1087@gslingacademy.com,female,false,4,false,22,Software Engineer,92,91,85,94,69,80,71,83.14
+1091,Brandon,Foster,brandon.foster.1091@gslingacademy.com,male,true,3,true,34,Scientist,77,93,83,84,83,84,71,82.14
+1093,George,Kerr,george.kerr.1093@gslingacademy.com,male,true,1,false,34,Lawyer,94,82,83,76,83,93,94,86.43
+1095,Jodi,Price,jodi.price.1095@gslingacademy.com,female,false,0,false,19,Software Engineer,91,91,66,97,62,89,82,82.57
+1097,Tristan,Martinez,tristan.martinez.1097@gslingacademy.com,male,false,3,false,18,Accountant,93,79,86,72,89,61,98,82.57
+1099,Steven,Allen,steven.allen.1099@gslingacademy.com,male,false,1,false,29,Unknown,92,61,96,79,97,89,78,84.57
+1101,Sabrina,Zavala,sabrina.zavala.1101@gslingacademy.com,female,false,1,false,31,Scientist,92,78,96,91,82,98,100,91.0
+1102,Corey,Merritt,corey.merritt.1102@gslingacademy.com,male,false,2,false,14,Accountant,90,88,71,96,72,74,80,81.57
+1106,Jose,Wood,jose.wood.1106@gslingacademy.com,male,false,1,false,32,Scientist,83,63,93,94,93,90,78,84.86
+1108,Thomas,George,thomas.george.1108@gslingacademy.com,male,false,0,false,12,Banker,83,81,96,96,62,82,77,82.43
+1109,Charles,Torres,charles.torres.1109@gslingacademy.com,male,false,2,false,24,Banker,84,63,98,70,92,78,93,82.57
+1111,Diana,Long,diana.long.1111@gslingacademy.com,female,false,0,false,33,Accountant,77,99,73,83,71,82,80,80.71
+1112,Jonathan,Johnson,jonathan.johnson.1112@gslingacademy.com,male,false,0,false,13,Construction Engineer,94,88,98,64,99,98,96,91.0
+1113,Nicole,Robinson,nicole.robinson.1113@gslingacademy.com,female,false,3,false,10,Teacher,93,64,81,74,96,94,98,85.71
+1114,Rebecca,Mckinney,rebecca.mckinney.1114@gslingacademy.com,female,false,3,false,38,Doctor,92,88,90,94,88,92,96,91.43
+1115,Daniel,Guerrero,daniel.guerrero.1115@gslingacademy.com,male,false,2,false,5,Real Estate Developer,73,87,92,99,84,91,71,85.29
+1116,Jillian,Dominguez,jillian.dominguez.1116@gslingacademy.com,female,false,3,true,35,Unknown,90,87,100,98,91,98,96,94.29
+1117,Samantha,Phillips,samantha.phillips.1117@gslingacademy.com,female,true,10,false,1,Business Owner,87,58,85,82,100,87,91,84.29
+1118,Dylan,Rogers,dylan.rogers.1118@gslingacademy.com,male,false,2,false,21,Software Engineer,88,74,99,72,63,87,79,80.29
+1119,Brittany,Spencer,brittany.spencer.1119@gslingacademy.com,female,false,6,false,5,Unknown,88,99,71,85,82,94,90,87.0
+1120,Melissa,Terry,melissa.terry.1120@gslingacademy.com,female,true,1,true,15,Banker,96,87,64,88,64,92,77,81.14
+1121,Robin,Perez,robin.perez.1121@gslingacademy.com,female,false,3,false,28,Doctor,89,96,85,91,100,91,91,91.86
+1123,Daniel,Lewis,daniel.lewis.1123@gslingacademy.com,male,false,2,false,35,Doctor,95,98,97,94,88,99,96,95.29
+1125,Stephen,Sosa,stephen.sosa.1125@gslingacademy.com,male,false,2,false,16,Construction Engineer,87,89,91,76,77,97,61,82.57
+1128,Paul,Taylor,paul.taylor.1128@gslingacademy.com,male,false,6,false,35,Construction Engineer,90,86,99,94,100,89,85,91.86
+1130,Emma,Jones,emma.jones.1130@gslingacademy.com,female,false,3,true,14,Accountant,96,100,96,87,83,81,95,91.14
+1132,Brett,Myers,brett.myers.1132@gslingacademy.com,male,false,2,true,1,Game Developer,99,60,87,94,71,93,93,85.29
+1133,Lisa,Alexander,lisa.alexander.1133@gslingacademy.com,female,false,4,false,14,Teacher,86,99,64,88,84,95,97,87.57
+1134,Stephanie,Allen,stephanie.allen.1134@gslingacademy.com,female,false,4,true,11,Designer,96,61,85,87,83,80,79,81.57
+1135,Rebecca,Clark,rebecca.clark.1135@gslingacademy.com,female,false,3,false,28,Lawyer,87,99,70,81,62,90,91,82.86
+1136,Andrew,Sanders,andrew.sanders.1136@gslingacademy.com,male,false,6,false,18,Software Engineer,89,90,96,97,87,84,63,86.57
+1139,Nicole,Daniel,nicole.daniel.1139@gslingacademy.com,female,false,0,false,32,Accountant,88,93,91,92,53,65,88,81.43
+1140,Sarah,Wells,sarah.wells.1140@gslingacademy.com,female,false,3,false,3,Real Estate Developer,56,75,78,82,98,99,81,81.29
+1141,Laura,Stone,laura.stone.1141@gslingacademy.com,female,true,1,false,33,Accountant,94,79,64,79,96,98,93,86.14
+1144,Tammy,Andrews,tammy.andrews.1144@gslingacademy.com,female,false,2,false,10,Stock Investor,96,83,64,84,98,79,99,86.14
+1146,Michael,Lutz,michael.lutz.1146@gslingacademy.com,male,false,3,false,5,Game Developer,86,76,92,86,75,67,79,80.14
+1147,Brian,Myers,brian.myers.1147@gslingacademy.com,male,false,4,false,33,Doctor,94,74,95,82,100,63,97,86.43
+1148,Maria,Adams,maria.adams.1148@gslingacademy.com,female,false,2,true,29,Software Engineer,88,83,94,80,97,95,78,87.86
+1153,Desiree,Moore,desiree.moore.1153@gslingacademy.com,female,false,1,false,25,Software Engineer,99,98,80,83,89,68,61,82.57
+1154,Jessica,Turner,jessica.turner.1154@gslingacademy.com,female,false,0,false,15,Teacher,67,64,99,84,100,81,78,81.86
+1155,Scott,Bishop,scott.bishop.1155@gslingacademy.com,male,false,6,false,10,Banker,84,94,60,83,97,75,97,84.29
+1156,Cassandra,Flores,cassandra.flores.1156@gslingacademy.com,female,true,3,true,0,Artist,72,62,96,95,97,71,83,82.29
+1157,Miguel,Hernandez,miguel.hernandez.1157@gslingacademy.com,male,true,1,false,17,Designer,74,88,99,92,93,85,81,87.43
+1163,Jeremy,Montgomery,jeremy.montgomery.1163@gslingacademy.com,male,false,1,true,3,Business Owner,92,84,86,80,73,97,88,85.71
+1165,Rebecca,Roman,rebecca.roman.1165@gslingacademy.com,female,false,1,false,2,Artist,62,100,91,75,99,76,78,83.0
+1166,Frank,Lopez,frank.lopez.1166@gslingacademy.com,male,false,0,false,0,Real Estate Developer,100,85,81,91,75,64,83,82.71
+1167,Thomas,Hernandez,thomas.hernandez.1167@gslingacademy.com,male,false,5,true,3,Game Developer,94,65,100,77,66,96,68,80.86
+1168,Crystal,Miller,crystal.miller.1168@gslingacademy.com,female,false,4,false,4,Artist,98,80,66,94,86,72,86,83.14
+1169,Nicholas,Wallace,nicholas.wallace.1169@gslingacademy.com,male,false,3,false,21,Construction Engineer,94,81,88,81,71,92,73,82.86
+1172,Angel,Green,angel.green.1172@gslingacademy.com,female,false,7,false,49,Doctor,99,98,94,96,95,88,92,94.57
+1175,Terry,Dean,terry.dean.1175@gslingacademy.com,male,true,1,false,20,Banker,82,70,86,66,97,93,91,83.57
+1178,Mark,Stevens,mark.stevens.1178@gslingacademy.com,male,false,0,false,30,Unknown,60,71,91,83,93,88,97,83.29
+1180,Melissa,Deleon,melissa.deleon.1180@gslingacademy.com,female,false,3,false,38,Doctor,96,92,93,91,88,90,88,91.14
+1184,Kenneth,Turner,kenneth.turner.1184@gslingacademy.com,male,false,9,true,11,Construction Engineer,82,85,94,75,97,98,76,86.71
+1185,Lisa,Bailey,lisa.bailey.1185@gslingacademy.com,female,false,3,true,30,Software Engineer,85,78,99,81,60,83,75,80.14
+1187,Gabriel,Wilson,gabriel.wilson.1187@gslingacademy.com,male,false,2,false,35,Accountant,87,86,89,94,93,91,88,89.71
+1189,Jessica,Williams,jessica.williams.1189@gslingacademy.com,female,false,9,true,6,Real Estate Developer,91,94,75,86,84,67,97,84.86
+1190,Hector,Cox,hector.cox.1190@gslingacademy.com,male,false,1,false,33,Doctor,100,90,89,91,86,75,72,86.14
+1192,Adam,Wallace,adam.wallace.1192@gslingacademy.com,male,false,3,false,11,Designer,75,92,70,62,87,87,98,81.57
+1196,Ryan,Sutton,ryan.sutton.1196@gslingacademy.com,male,false,1,false,1,Game Developer,91,72,85,78,92,82,85,83.57
+1197,Rick,Garcia,rick.garcia.1197@gslingacademy.com,male,false,1,true,12,Construction Engineer,94,65,90,79,97,76,75,82.29
+1198,Frank,Schmitt,frank.schmitt.1198@gslingacademy.com,male,false,7,false,28,Construction Engineer,81,82,99,86,88,60,89,83.57
+1199,Alan,Mcgrath,alan.mcgrath.1199@gslingacademy.com,male,false,2,false,20,Accountant,94,82,91,94,100,99,69,89.86
+1200,Lauren,Gomez,lauren.gomez.1200@gslingacademy.com,female,false,3,false,35,Doctor,99,89,93,87,86,90,96,91.43
+1201,Katherine,Taylor,katherine.taylor.1201@gslingacademy.com,female,false,0,false,33,Lawyer,88,83,62,88,100,83,84,84.0
+1205,Ronald,Lane,ronald.lane.1205@gslingacademy.com,male,false,3,false,27,Construction Engineer,96,70,82,71,99,90,65,81.86
+1207,Nancy,Esparza,nancy.esparza.1207@gslingacademy.com,female,true,2,false,17,Software Engineer,94,90,77,65,83,79,96,83.43
+1209,Heather,Davis,heather.davis.1209@gslingacademy.com,female,false,2,true,9,Real Estate Developer,68,94,92,77,79,88,74,81.71
+1211,Tracy,Garcia,tracy.garcia.1211@gslingacademy.com,female,false,5,false,28,Banker,92,77,75,84,74,82,78,80.29
+1212,Brenda,Rhodes,brenda.rhodes.1212@gslingacademy.com,female,false,5,false,28,Stock Investor,90,78,86,83,98,71,84,84.29
+1213,Sarah,Brooks,sarah.brooks.1213@gslingacademy.com,female,false,2,false,26,Doctor,84,67,89,96,88,60,88,81.71
+1215,Allison,Bond,allison.bond.1215@gslingacademy.com,female,false,3,false,15,Teacher,87,89,94,82,81,98,88,88.43
+1217,Carol,Nguyen,carol.nguyen.1217@gslingacademy.com,female,false,3,true,31,Writer,76,83,100,96,65,98,97,87.86
+1221,Larry,Bruce,larry.bruce.1221@gslingacademy.com,male,false,5,false,31,Lawyer,99,81,80,89,75,83,93,85.71
+1223,Matthew,Boyd,matthew.boyd.1223@gslingacademy.com,male,false,4,true,30,Accountant,92,90,92,78,59,68,96,82.14
+1224,Ronald,Brewer,ronald.brewer.1224@gslingacademy.com,male,false,2,true,28,Lawyer,100,94,76,60,95,90,66,83.0
+1225,Kimberly,Mcgee,kimberly.mcgee.1225@gslingacademy.com,female,true,3,false,24,Doctor,89,67,98,94,89,60,95,84.57
+1227,David,Coffey,david.coffey.1227@gslingacademy.com,male,false,6,false,6,Real Estate Developer,89,64,78,85,68,84,99,81.0
+1229,Holly,Richardson,holly.richardson.1229@gslingacademy.com,female,false,2,false,12,Teacher,95,82,70,81,94,93,69,83.43
+1230,Justin,Brooks,justin.brooks.1230@gslingacademy.com,male,false,7,false,3,Unknown,93,74,98,100,62,83,87,85.29
+1231,Joan,Frederick,joan.frederick.1231@gslingacademy.com,female,false,4,false,26,Lawyer,94,91,98,94,88,97,94,93.71
+1232,Loretta,Webb,loretta.webb.1232@gslingacademy.com,female,false,4,false,18,Accountant,85,80,84,96,45,84,90,80.57
+1233,Toni,Zimmerman,toni.zimmerman.1233@gslingacademy.com,female,false,5,false,31,Accountant,94,98,74,94,35,95,80,81.43
+1234,Jaime,Houston,jaime.houston.1234@gslingacademy.com,female,false,1,false,17,Teacher,95,88,85,66,70,72,97,81.86
+1235,Jacqueline,Goodman,jacqueline.goodman.1235@gslingacademy.com,female,false,2,true,23,Software Engineer,97,82,100,69,64,73,88,81.86
+1236,Brian,Crawford,brian.crawford.1236@gslingacademy.com,male,false,0,false,17,Designer,100,83,67,77,88,76,84,82.14
+1237,John,Reynolds,john.reynolds.1237@gslingacademy.com,male,false,4,false,29,Doctor,99,65,97,89,87,72,86,85.0
+1240,Christie,Lane,christie.lane.1240@gslingacademy.com,female,false,3,false,35,Unknown,99,85,98,91,86,97,85,91.57
+1241,Traci,Johnson,traci.johnson.1241@gslingacademy.com,female,false,5,false,35,Designer,99,89,88,94,99,89,92,92.86
+1242,Robert,Hartman,robert.hartman.1242@gslingacademy.com,male,false,3,false,28,Accountant,79,83,78,89,83,79,76,81.0
+1247,Donna,Andrews,donna.andrews.1247@gslingacademy.com,female,false,1,false,22,Doctor,94,98,96,88,96,61,80,87.57
+1248,Timothy,Hall,timothy.hall.1248@gslingacademy.com,male,true,1,false,26,Software Engineer,99,85,97,72,79,92,82,86.57
+1251,David,Fields,david.fields.1251@gslingacademy.com,male,false,4,true,10,Banker,92,65,81,79,84,85,74,80.0
+1252,Terri,Lyons,terri.lyons.1252@gslingacademy.com,female,false,3,true,21,Writer,69,77,82,93,92,90,71,82.0
+1253,Eric,Jones,eric.jones.1253@gslingacademy.com,male,true,1,false,30,Software Engineer,92,98,61,99,77,72,75,82.0
+1256,Katrina,Montgomery,katrina.montgomery.1256@gslingacademy.com,female,false,5,false,3,Artist,65,67,91,81,97,99,75,82.14
+1259,Melissa,Edwards,melissa.edwards.1259@gslingacademy.com,female,false,2,false,17,Software Engineer,97,97,90,69,75,68,70,80.86
+1262,Ryan,Ruiz,ryan.ruiz.1262@gslingacademy.com,male,false,3,true,21,Doctor,96,79,92,85,95,69,65,83.0
+1264,Amanda,Edwards,amanda.edwards.1264@gslingacademy.com,female,false,3,true,27,Unknown,76,72,97,65,87,93,84,82.0
+1265,Emily,Waters,emily.waters.1265@gslingacademy.com,female,true,4,true,24,Stock Investor,86,68,98,87,61,78,96,82.0
+1266,John,Stevenson,john.stevenson.1266@gslingacademy.com,male,false,5,false,27,Construction Engineer,98,100,100,81,73,75,99,89.43
+1267,Kevin,Hoffman,kevin.hoffman.1267@gslingacademy.com,male,false,3,false,14,Government Officer,88,74,88,92,83,71,89,83.57
+1269,Jessica,Smith,jessica.smith.1269@gslingacademy.com,female,false,1,false,24,Lawyer,88,100,89,87,76,89,85,87.71
+1270,Shannon,Martinez,shannon.martinez.1270@gslingacademy.com,female,false,4,false,0,Business Owner,78,73,89,86,69,84,97,82.29
+1271,Kenneth,Baker,kenneth.baker.1271@gslingacademy.com,male,false,3,false,35,Doctor,87,85,96,98,88,99,92,92.14
+1274,Sharon,Stephenson,sharon.stephenson.1274@gslingacademy.com,female,false,1,false,5,Game Developer,99,72,90,83,90,99,97,90.0
+1276,Stephanie,Kennedy,stephanie.kennedy.1276@gslingacademy.com,female,false,4,false,8,Government Officer,98,90,70,97,69,79,74,82.43
+1279,Danielle,Tran,danielle.tran.1279@gslingacademy.com,female,true,1,true,26,Banker,79,100,79,60,100,84,93,85.0
+1280,Autumn,Barrett,autumn.barrett.1280@gslingacademy.com,female,false,2,false,24,Banker,77,66,61,98,90,95,73,80.0
+1281,Jennifer,Landry,jennifer.landry.1281@gslingacademy.com,female,false,5,false,24,Banker,89,100,90,81,86,80,92,88.29
+1284,Robert,Hancock,robert.hancock.1284@gslingacademy.com,male,false,2,false,1,Artist,79,88,97,94,89,82,97,89.43
+1285,Stephanie,Rodriguez,stephanie.rodriguez.1285@gslingacademy.com,female,false,2,false,15,Banker,92,65,88,78,67,95,96,83.0
+1286,Kristen,Evans,kristen.evans.1286@gslingacademy.com,female,false,5,false,32,Banker,85,62,92,89,92,75,78,81.86
+1289,Lucas,Jenkins,lucas.jenkins.1289@gslingacademy.com,male,false,0,false,35,Banker,93,89,88,86,85,89,95,89.29
+1291,Todd,Stephens,todd.stephens.1291@gslingacademy.com,male,false,1,false,13,Government Officer,62,91,92,61,85,98,72,80.14
+1292,Denise,Blackburn,denise.blackburn.1292@gslingacademy.com,female,true,2,true,20,Stock Investor,82,74,80,60,96,76,99,81.0
+1293,Susan,Perez,susan.perez.1293@gslingacademy.com,female,false,5,false,5,Artist,83,94,77,97,78,60,85,82.0
+1295,Rebecca,Daniel,rebecca.daniel.1295@gslingacademy.com,female,false,2,false,34,Banker,84,74,90,99,90,92,72,85.86
+1296,Alexandria,Harris,alexandria.harris.1296@gslingacademy.com,female,false,6,false,34,Writer,91,75,82,68,88,98,88,84.29
+1297,Danny,Taylor,danny.taylor.1297@gslingacademy.com,male,false,2,false,21,Construction Engineer,83,81,96,62,66,90,91,81.29
+1300,Jesus,Jones,jesus.jones.1300@gslingacademy.com,male,false,4,false,31,Lawyer,81,92,97,73,90,90,60,83.29
+1302,Christopher,Lopez,christopher.lopez.1302@gslingacademy.com,male,false,2,false,13,Construction Engineer,97,65,96,92,91,66,74,83.0
+1303,Mario,Hopkins,mario.hopkins.1303@gslingacademy.com,male,false,3,false,28,Accountant,97,88,88,79,100,74,83,87.0
+1304,Cody,Burke,cody.burke.1304@gslingacademy.com,male,false,5,false,27,Software Engineer,100,89,98,81,78,91,87,89.14
+1306,Robert,Brown,robert.brown.1306@gslingacademy.com,male,false,2,false,33,Software Engineer,97,98,83,87,60,78,70,81.86
+1308,Elizabeth,Smith,elizabeth.smith.1308@gslingacademy.com,female,false,0,false,29,Lawyer,100,92,67,89,90,83,89,87.14
+1309,Jennifer,Martin,jennifer.martin.1309@gslingacademy.com,female,false,1,false,13,Writer,92,77,89,97,61,93,82,84.43
+1311,Lori,Johnson,lori.johnson.1311@gslingacademy.com,female,false,6,false,15,Software Engineer,98,67,74,94,94,96,85,86.86
+1312,Martin,Garcia,martin.garcia.1312@gslingacademy.com,male,false,2,false,2,Unknown,62,74,98,97,72,72,95,81.43
+1313,Stacy,Collins,stacy.collins.1313@gslingacademy.com,female,false,3,false,27,Accountant,95,88,85,86,76,78,81,84.14
+1314,Timothy,Bailey,timothy.bailey.1314@gslingacademy.com,male,false,1,false,22,Banker,87,90,80,88,71,95,81,84.57
+1315,Susan,Gonzalez,susan.gonzalez.1315@gslingacademy.com,female,false,5,true,24,Accountant,85,85,67,91,75,93,81,82.43
+1316,Nicole,Harris,nicole.harris.1316@gslingacademy.com,female,false,6,false,27,Banker,96,72,66,80,72,83,98,81.0
+1318,Gregory,Barton,gregory.barton.1318@gslingacademy.com,male,false,3,false,17,Construction Engineer,89,92,88,99,92,62,71,84.71
+1319,Dakota,Clark,dakota.clark.1319@gslingacademy.com,male,false,1,false,14,Construction Engineer,90,73,98,72,69,84,86,81.71
+1320,Robin,Leonard,robin.leonard.1320@gslingacademy.com,female,false,5,false,14,Banker,99,72,74,88,90,81,95,85.57
+1324,Jeffrey,Andrews,jeffrey.andrews.1324@gslingacademy.com,male,false,3,false,4,Game Developer,92,63,100,97,91,87,68,85.43
+1325,Christina,Martinez,christina.martinez.1325@gslingacademy.com,female,false,10,false,33,Lawyer,94,89,96,98,61,95,67,85.71
+1326,Samuel,Becker,samuel.becker.1326@gslingacademy.com,male,false,2,false,31,Banker,89,99,89,71,74,94,78,84.86
+1327,Carlos,Flynn,carlos.flynn.1327@gslingacademy.com,male,false,1,false,16,Construction Engineer,90,100,98,95,97,74,63,88.14
+1328,Roberto,Martin,roberto.martin.1328@gslingacademy.com,male,false,5,false,15,Unknown,69,81,83,68,76,90,95,80.29
+1335,Bryan,Mitchell,bryan.mitchell.1335@gslingacademy.com,male,false,0,false,23,Software Engineer,87,90,92,62,96,77,80,83.43
+1336,Katie,Clark,katie.clark.1336@gslingacademy.com,female,true,3,false,28,Software Engineer,91,98,60,88,63,78,95,81.86
+1337,Kathleen,Simpson,kathleen.simpson.1337@gslingacademy.com,female,false,7,false,31,Lawyer,100,94,94,87,65,83,95,88.29
+1339,Derrick,Ortiz,derrick.ortiz.1339@gslingacademy.com,male,false,2,false,6,Stock Investor,84,86,96,95,75,61,99,85.14
+1340,Calvin,Huynh,calvin.huynh.1340@gslingacademy.com,male,false,1,false,33,Lawyer,86,86,64,61,97,97,91,83.14
+1343,Kimberly,Wood,kimberly.wood.1343@gslingacademy.com,female,false,2,false,26,Accountant,95,79,95,62,69,82,94,82.29
+1344,Gina,Kennedy,gina.kennedy.1344@gslingacademy.com,female,false,1,false,3,Artist,65,67,90,99,93,91,99,86.29
+1345,Jeremy,Ward,jeremy.ward.1345@gslingacademy.com,male,false,2,false,10,Unknown,85,90,61,94,86,79,90,83.57
+1346,Patricia,Rhodes,patricia.rhodes.1346@gslingacademy.com,female,false,5,false,24,Doctor,99,82,81,98,86,85,85,88.0
+1348,Pamela,Moyer,pamela.moyer.1348@gslingacademy.com,female,false,1,false,25,Software Engineer,100,87,88,100,89,98,71,90.43
+1352,Kevin,Diaz,kevin.diaz.1352@gslingacademy.com,male,false,9,false,31,Stock Investor,96,76,74,92,96,74,99,86.71
+1353,Beth,Jones,beth.jones.1353@gslingacademy.com,female,false,2,true,9,Real Estate Developer,58,81,100,97,74,90,87,83.86
+1357,Lauren,Arias,lauren.arias.1357@gslingacademy.com,female,true,10,false,2,Business Owner,81,100,64,61,91,76,93,80.86
+1360,Nicole,Garcia,nicole.garcia.1360@gslingacademy.com,female,true,9,false,4,Business Owner,89,100,72,73,78,67,91,81.43
+1361,William,Lee,william.lee.1361@gslingacademy.com,male,false,4,false,35,Software Engineer,91,98,93,93,88,96,97,93.71
+1362,Christopher,Bowen,christopher.bowen.1362@gslingacademy.com,male,false,6,false,27,Doctor,85,72,80,85,94,96,87,85.57
+1365,Joseph,Blake,joseph.blake.1365@gslingacademy.com,male,false,4,false,29,Doctor,86,71,86,93,99,92,77,86.29
+1366,Christina,Velasquez,christina.velasquez.1366@gslingacademy.com,female,false,1,false,33,Lawyer,94,85,78,66,95,87,95,85.71
+1367,Thomas,Calderon,thomas.calderon.1367@gslingacademy.com,male,false,1,false,18,Writer,83,96,72,81,86,93,75,83.71
+1368,Jorge,Lee,jorge.lee.1368@gslingacademy.com,male,false,2,false,11,Unknown,98,77,91,88,87,76,68,83.57
+1370,Vincent,Wilson,vincent.wilson.1370@gslingacademy.com,male,false,2,false,19,Software Engineer,95,92,73,94,73,70,94,84.43
+1373,James,Tate,james.tate.1373@gslingacademy.com,male,false,10,false,11,Construction Engineer,100,60,87,60,86,93,75,80.14
+1374,Charles,May,charles.may.1374@gslingacademy.com,male,false,1,false,16,Designer,76,76,92,86,79,85,78,81.71
+1376,Debra,Reynolds,debra.reynolds.1376@gslingacademy.com,female,false,1,false,15,Banker,96,95,67,88,68,93,75,83.14
+1377,Eric,Doyle,eric.doyle.1377@gslingacademy.com,male,false,4,false,31,Writer,85,87,99,65,66,95,77,82.0
+1378,John,Perez,john.perez.1378@gslingacademy.com,male,false,4,false,29,Software Engineer,91,93,62,63,100,85,85,82.71
+1381,Shelley,Murphy,shelley.murphy.1381@gslingacademy.com,female,false,2,false,23,Software Engineer,99,75,79,87,63,90,90,83.29
+1382,Robin,Carr,robin.carr.1382@gslingacademy.com,female,false,2,false,32,Scientist,81,64,81,92,87,84,95,83.43
+1383,Julie,Lambert,julie.lambert.1383@gslingacademy.com,female,false,5,false,9,Teacher,91,87,71,98,93,83,81,86.29
+1384,Cynthia,Rodriguez,cynthia.rodriguez.1384@gslingacademy.com,female,false,3,false,16,Software Engineer,91,84,95,97,88,70,77,86.0
+1386,Patricia,Pope,patricia.pope.1386@gslingacademy.com,female,false,3,true,5,Artist,60,69,80,87,100,93,92,83.0
+1387,Bryan,Pacheco,bryan.pacheco.1387@gslingacademy.com,male,false,3,false,14,Software Engineer,90,95,68,75,71,68,95,80.29
+1388,Steven,Richardson,steven.richardson.1388@gslingacademy.com,male,false,2,false,20,Banker,94,88,78,99,65,76,68,81.14
+1390,Laura,Campbell,laura.campbell.1390@gslingacademy.com,female,true,2,false,13,Banker,78,89,83,80,67,90,93,82.86
+1392,Angela,Moran,angela.moran.1392@gslingacademy.com,female,false,5,false,26,Banker,97,84,70,90,97,95,87,88.57
+1395,Joseph,Erickson,joseph.erickson.1395@gslingacademy.com,male,false,4,true,20,Software Engineer,89,88,86,77,87,88,78,84.71
+1396,Bradley,Cook,bradley.cook.1396@gslingacademy.com,male,false,3,false,34,Construction Engineer,99,93,98,74,87,88,78,88.14
+1397,Tony,Montgomery,tony.montgomery.1397@gslingacademy.com,male,false,2,false,42,Doctor,85,96,98,85,95,96,97,93.14
+1398,Drew,Williams,drew.williams.1398@gslingacademy.com,male,false,6,false,4,Game Developer,89,78,89,91,76,96,81,85.71
+1400,Nathan,Calhoun,nathan.calhoun.1400@gslingacademy.com,male,false,1,false,29,Construction Engineer,86,100,86,96,73,60,77,82.57
+1403,Nicholas,Lester,nicholas.lester.1403@gslingacademy.com,male,false,5,false,27,Software Engineer,99,78,92,65,90,96,96,88.0
+1405,Connor,Mitchell,connor.mitchell.1405@gslingacademy.com,male,false,10,false,33,Lawyer,72,80,84,91,96,93,74,84.29
+1406,Christine,Nelson,christine.nelson.1406@gslingacademy.com,female,false,1,false,15,Teacher,94,98,65,98,78,96,86,87.86
+1409,Stacy,Sanders,stacy.sanders.1409@gslingacademy.com,female,true,1,false,28,Doctor,89,76,100,100,99,68,79,87.29
+1411,Julie,Nichols,julie.nichols.1411@gslingacademy.com,female,false,2,false,22,Doctor,96,73,80,99,91,82,91,87.43
+1413,William,Ryan,william.ryan.1413@gslingacademy.com,male,false,2,false,34,Software Engineer,93,65,81,94,92,60,100,83.57
+1416,Laura,Baxter,laura.baxter.1416@gslingacademy.com,female,true,1,false,0,Business Owner,73,85,84,88,78,87,76,81.57
+1418,Kayla,Schwartz,kayla.schwartz.1418@gslingacademy.com,female,false,0,false,20,Accountant,92,66,77,96,92,62,90,82.14
+1419,Jason,Myers,jason.myers.1419@gslingacademy.com,male,false,1,false,18,Software Engineer,99,99,69,92,95,79,81,87.71
+1420,Mary,Arnold,mary.arnold.1420@gslingacademy.com,female,false,1,false,35,Designer,99,96,99,91,94,92,99,95.71
+1422,Misty,Stewart,misty.stewart.1422@gslingacademy.com,female,false,1,false,27,Unknown,87,91,92,66,62,89,76,80.43
+1423,Paul,Johnson,paul.johnson.1423@gslingacademy.com,male,false,4,false,32,Doctor,86,78,81,87,99,71,97,85.57
+1425,Roger,Dixon,roger.dixon.1425@gslingacademy.com,male,false,7,false,3,Game Developer,96,64,85,86,93,92,65,83.0
+1427,Amanda,Davis,amanda.davis.1427@gslingacademy.com,female,false,2,false,9,Teacher,98,65,66,87,78,84,91,81.29
+1428,Michael,Ferguson,michael.ferguson.1428@gslingacademy.com,male,false,3,false,26,Lawyer,85,87,85,69,80,99,93,85.43
+1429,Melissa,Robinson,melissa.robinson.1429@gslingacademy.com,female,false,1,false,28,Software Engineer,85,96,100,75,63,87,89,85.0
+1430,Kathryn,Rivera,kathryn.rivera.1430@gslingacademy.com,female,true,1,false,35,Banker,89,94,92,98,92,92,99,93.71
+1431,Javier,Macdonald,javier.macdonald.1431@gslingacademy.com,male,false,4,false,32,Banker,93,97,93,66,83,88,79,85.57
+1432,Angela,Elliott,angela.elliott.1432@gslingacademy.com,female,true,2,false,35,Software Engineer,96,91,95,88,89,85,92,90.86
+1433,Christine,Collins,christine.collins.1433@gslingacademy.com,female,false,3,false,26,Designer,84,64,98,100,89,79,96,87.14
+1434,Calvin,Taylor,calvin.taylor.1434@gslingacademy.com,male,false,3,false,14,Banker,76,97,99,83,74,94,99,88.86
+1437,Daniel,Thomas,daniel.thomas.1437@gslingacademy.com,male,false,1,false,33,Construction Engineer,90,86,100,90,76,66,83,84.43
+1438,Brian,Hess,brian.hess.1438@gslingacademy.com,male,false,1,false,35,Banker,85,93,85,91,86,94,89,89.0
+1440,Kathryn,Sanchez,kathryn.sanchez.1440@gslingacademy.com,female,false,2,false,23,Designer,74,90,90,80,91,92,100,88.14
+1441,Jeremy,Cook,jeremy.cook.1441@gslingacademy.com,male,false,2,true,27,Lawyer,83,89,95,70,95,80,70,83.14
+1442,Michael,Anderson,michael.anderson.1442@gslingacademy.com,male,false,6,false,31,Software Engineer,87,96,79,79,74,86,85,83.71
+1445,Jennifer,Gonzales,jennifer.gonzales.1445@gslingacademy.com,female,false,2,false,7,Teacher,79,78,100,90,89,80,68,83.43
+1447,Anthony,Adams,anthony.adams.1447@gslingacademy.com,male,false,0,false,31,Software Engineer,87,78,96,84,97,89,82,87.57
+1454,Peter,Peck,peter.peck.1454@gslingacademy.com,male,false,2,false,24,Lawyer,96,88,68,95,67,95,75,83.43
+1456,Michael,Vance,michael.vance.1456@gslingacademy.com,male,false,4,false,29,Lawyer,71,93,90,89,69,94,79,83.57
+1457,Joanne,Howard,joanne.howard.1457@gslingacademy.com,female,false,3,false,49,Doctor,98,90,87,92,92,99,98,93.71
+1458,James,Clarke,james.clarke.1458@gslingacademy.com,male,false,4,false,6,Unknown,66,97,82,70,93,68,98,82.0
+1459,Michael,Smith,michael.smith.1459@gslingacademy.com,male,false,7,true,33,Accountant,99,82,69,84,79,88,67,81.14
+1463,Allison,Hendricks,allison.hendricks.1463@gslingacademy.com,female,false,2,false,35,Lawyer,89,90,99,91,94,96,85,92.0
+1465,Gregory,Ryan,gregory.ryan.1465@gslingacademy.com,male,false,1,false,29,Stock Investor,80,96,79,95,74,95,61,82.86
+1466,Jacob,Hall,jacob.hall.1466@gslingacademy.com,male,false,3,false,20,Software Engineer,97,93,67,85,90,72,96,85.71
+1467,Mark,Wright,mark.wright.1467@gslingacademy.com,male,true,3,false,49,Doctor,87,86,87,91,86,96,92,89.29
+1469,Kimberly,Dyer,kimberly.dyer.1469@gslingacademy.com,female,false,2,false,20,Unknown,99,93,90,79,93,71,84,87.0
+1473,Christine,Smith,christine.smith.1473@gslingacademy.com,female,false,4,true,4,Artist,79,100,75,85,100,81,64,83.43
+1474,Mark,Robinson,mark.robinson.1474@gslingacademy.com,male,false,1,false,11,Construction Engineer,89,70,92,100,100,95,65,87.29
+1475,Joan,Estrada,joan.estrada.1475@gslingacademy.com,female,false,3,false,15,Teacher,77,73,67,67,88,89,99,80.0
+1476,Shelby,Lewis,shelby.lewis.1476@gslingacademy.com,female,false,1,true,16,Banker,95,79,85,73,74,86,68,80.0
+1478,Cynthia,Martinez,cynthia.martinez.1478@gslingacademy.com,female,false,1,true,26,Software Engineer,98,85,95,92,74,79,63,83.71
+1481,Timothy,Fowler,timothy.fowler.1481@gslingacademy.com,male,false,4,true,32,Software Engineer,89,84,84,100,77,62,69,80.71
+1482,Samantha,Ibarra,samantha.ibarra.1482@gslingacademy.com,female,false,5,false,24,Doctor,86,75,97,93,88,74,97,87.14
+1483,Michelle,Guerrero,michelle.guerrero.1483@gslingacademy.com,female,false,3,true,20,Software Engineer,99,77,60,99,100,83,72,84.29
+1486,David,Jimenez,david.jimenez.1486@gslingacademy.com,male,false,8,true,5,Business Owner,40,97,92,93,92,65,82,80.14
+1489,Brenda,Houston,brenda.houston.1489@gslingacademy.com,female,false,1,true,27,Software Engineer,96,92,80,61,66,98,70,80.43
+1490,Daniel,Lee,daniel.lee.1490@gslingacademy.com,male,true,1,false,29,Lawyer,90,84,90,81,92,83,69,84.14
+1492,Rachel,Salas,rachel.salas.1492@gslingacademy.com,female,true,8,true,4,Business Owner,92,96,80,98,61,84,74,83.57
+1493,Oscar,Benjamin,oscar.benjamin.1493@gslingacademy.com,male,false,3,false,21,Doctor,100,82,84,100,90,62,87,86.43
+1494,Debra,Brown,debra.brown.1494@gslingacademy.com,female,false,3,false,31,Stock Investor,94,63,98,73,63,98,100,84.14
+1495,Jennifer,Martin,jennifer.martin.1495@gslingacademy.com,female,false,3,false,15,Banker,85,76,94,89,85,83,80,84.57
+1496,Jeffrey,Conley,jeffrey.conley.1496@gslingacademy.com,male,false,0,false,30,Lawyer,80,84,82,69,91,80,96,83.14
+1501,Beth,Stephens,beth.stephens.1501@gslingacademy.com,female,false,3,true,5,Real Estate Developer,79,93,100,83,78,80,87,85.71
+1505,Cynthia,White,cynthia.white.1505@gslingacademy.com,female,false,2,false,13,Teacher,63,94,65,98,69,90,85,80.57
+1506,Samantha,Hopkins,samantha.hopkins.1506@gslingacademy.com,female,false,7,false,10,Unknown,78,76,93,88,83,99,98,87.86
+1507,Destiny,Rhodes,destiny.rhodes.1507@gslingacademy.com,female,false,4,false,25,Software Engineer,95,94,69,73,71,93,71,80.86
+1508,Jessica,Jones,jessica.jones.1508@gslingacademy.com,female,false,4,false,13,Unknown,88,92,66,100,98,99,70,87.57
+1509,Mark,Smith,mark.smith.1509@gslingacademy.com,male,false,2,false,29,Construction Engineer,87,86,95,92,91,79,64,84.86
+1511,Jennifer,Fuentes,jennifer.fuentes.1511@gslingacademy.com,female,true,2,false,11,Stock Investor,89,65,82,77,90,76,84,80.43
+1512,Jennifer,Arnold,jennifer.arnold.1512@gslingacademy.com,female,false,1,false,26,Lawyer,90,100,89,69,100,95,94,91.0
+1513,Laura,Smith,laura.smith.1513@gslingacademy.com,female,false,0,false,12,Teacher,99,75,71,90,92,78,69,82.0
+1514,David,Shaw,david.shaw.1514@gslingacademy.com,male,true,0,false,32,Software Engineer,91,75,77,95,80,95,88,85.86
+1516,Hayley,Johnson,hayley.johnson.1516@gslingacademy.com,female,false,1,false,34,Unknown,60,93,99,81,96,92,80,85.86
+1519,Andrew,Stanley,andrew.stanley.1519@gslingacademy.com,male,false,2,true,25,Accountant,93,74,96,69,71,82,76,80.14
+1520,Mary,Taylor,mary.taylor.1520@gslingacademy.com,female,false,7,false,14,Software Engineer,92,74,90,87,89,94,87,87.57
+1523,Amanda,Padilla,amanda.padilla.1523@gslingacademy.com,female,false,2,false,2,Artist,91,87,84,91,96,88,82,88.43
+1529,Stephanie,Jones,stephanie.jones.1529@gslingacademy.com,female,false,3,false,23,Banker,83,69,66,95,93,77,77,80.0
+1531,Eduardo,Brown,eduardo.brown.1531@gslingacademy.com,male,false,0,false,48,Doctor,99,89,96,98,89,98,93,94.57
+1543,Jose,Hodge,jose.hodge.1543@gslingacademy.com,male,false,0,true,16,Construction Engineer,99,88,88,90,82,88,90,89.29
+1544,Steve,Kelly,steve.kelly.1544@gslingacademy.com,male,false,4,false,12,Stock Investor,100,67,100,60,94,72,70,80.43
+1548,William,Clay,william.clay.1548@gslingacademy.com,male,false,2,false,31,Stock Investor,99,88,97,97,71,67,79,85.43
+1550,Heidi,Ellis,heidi.ellis.1550@gslingacademy.com,female,false,4,false,2,Unknown,69,93,62,99,98,98,68,83.86
+1551,Cassandra,Mills,cassandra.mills.1551@gslingacademy.com,female,false,5,false,35,Banker,89,86,96,92,97,89,95,92.0
+1552,Robert,Hart,robert.hart.1552@gslingacademy.com,male,false,5,false,27,Designer,93,97,77,70,81,83,87,84.0
+1553,Natalie,Garrison,natalie.garrison.1553@gslingacademy.com,female,false,5,false,32,Software Engineer,96,83,67,86,81,92,73,82.57
+1554,Melissa,Campbell,melissa.campbell.1554@gslingacademy.com,female,true,4,false,24,Software Engineer,92,98,93,60,74,84,97,85.43
+1557,Keith,Hunt,keith.hunt.1557@gslingacademy.com,male,false,4,false,17,Software Engineer,91,92,95,90,73,75,95,87.29
+1558,Kevin,Turner,kevin.turner.1558@gslingacademy.com,male,true,3,false,18,Banker,95,91,74,61,94,86,87,84.0
+1559,Shane,Washington,shane.washington.1559@gslingacademy.com,male,false,5,false,15,Government Officer,61,94,87,74,92,79,97,83.43
+1561,Anna,Lane,anna.lane.1561@gslingacademy.com,female,false,7,false,3,Game Developer,94,97,97,75,79,68,92,86.0
+1562,Catherine,Ibarra,catherine.ibarra.1562@gslingacademy.com,female,false,5,false,31,Designer,94,68,89,90,91,98,72,86.0
+1566,Anthony,Walton,anthony.walton.1566@gslingacademy.com,male,true,1,false,29,Stock Investor,91,96,63,81,97,74,66,81.14
+1567,Meghan,Lewis,meghan.lewis.1567@gslingacademy.com,female,false,1,false,17,Banker,88,100,71,85,72,91,81,84.0
+1569,Brian,Gibson,brian.gibson.1569@gslingacademy.com,male,false,5,false,25,Writer,73,94,74,72,80,98,100,84.43
+1570,Eric,Heath,eric.heath.1570@gslingacademy.com,male,false,2,false,23,Software Engineer,94,94,74,66,73,92,80,81.86
+1572,Paul,Miller,paul.miller.1572@gslingacademy.com,male,false,7,true,11,Construction Engineer,97,91,91,61,68,77,97,83.14
+1574,Paula,Hernandez,paula.hernandez.1574@gslingacademy.com,female,true,2,false,48,Doctor,96,97,98,98,97,96,89,95.86
+1576,Jonathan,Carter,jonathan.carter.1576@gslingacademy.com,male,false,7,true,12,Banker,97,64,90,69,88,83,77,81.14
+1578,Anita,Carter,anita.carter.1578@gslingacademy.com,female,true,9,false,19,Accountant,89,99,96,72,84,62,98,85.71
+1579,Madeline,Holmes,madeline.holmes.1579@gslingacademy.com,female,false,0,false,17,Software Engineer,86,92,65,81,73,84,79,80.0
+1580,Luis,Klein,luis.klein.1580@gslingacademy.com,male,false,6,true,24,Unknown,73,71,84,96,92,94,75,83.57
+1581,Laura,Thornton,laura.thornton.1581@gslingacademy.com,female,false,2,false,11,Teacher,61,75,95,62,93,92,87,80.71
+1583,Kristin,Gilbert,kristin.gilbert.1583@gslingacademy.com,female,true,2,true,32,Doctor,90,99,94,91,92,85,64,87.86
+1585,Danny,Carlson,danny.carlson.1585@gslingacademy.com,male,false,5,true,23,Doctor,86,92,84,82,88,84,65,83.0
+1588,Jason,Thomas,jason.thomas.1588@gslingacademy.com,male,false,4,false,32,Scientist,98,82,91,93,85,75,78,86.0
+1589,Zachary,Houston,zachary.houston.1589@gslingacademy.com,male,false,1,false,34,Scientist,81,79,100,88,81,64,95,84.0
+1590,Donna,Hoffman,donna.hoffman.1590@gslingacademy.com,female,false,2,true,13,Unknown,73,87,72,98,82,89,98,85.57
+1591,Austin,Sanders,austin.sanders.1591@gslingacademy.com,male,false,1,false,24,Lawyer,84,95,87,100,96,92,76,90.0
+1592,Leslie,Mercado,leslie.mercado.1592@gslingacademy.com,female,false,5,false,32,Lawyer,81,90,82,80,98,81,91,86.14
+1593,Derrick,Tucker,derrick.tucker.1593@gslingacademy.com,male,false,2,false,21,Banker,100,77,90,83,88,91,80,87.0
+1595,Rhonda,Smith,rhonda.smith.1595@gslingacademy.com,female,false,6,false,34,Accountant,87,75,90,82,99,66,92,84.43
+1597,David,Sloan,david.sloan.1597@gslingacademy.com,male,false,3,false,25,Software Engineer,98,76,69,75,76,98,81,81.86
+1598,Amanda,Peterson,amanda.peterson.1598@gslingacademy.com,female,false,3,false,5,Game Developer,83,66,97,95,91,76,80,84.0
+1599,Cynthia,Weeks,cynthia.weeks.1599@gslingacademy.com,female,true,10,false,3,Business Owner,86,59,83,81,100,82,99,84.29
+1601,Joseph,Patterson,joseph.patterson.1601@gslingacademy.com,male,false,1,true,26,Designer,82,98,78,63,83,91,94,84.14
+1602,Jill,Davis,jill.davis.1602@gslingacademy.com,female,false,9,false,2,Business Owner,100,71,70,86,80,91,62,80.0
+1603,Amy,Moore,amy.moore.1603@gslingacademy.com,female,false,3,true,1,Real Estate Developer,100,80,88,81,93,93,84,88.43
+1605,Tamara,Bennett,tamara.bennett.1605@gslingacademy.com,female,false,10,false,25,Banker,93,92,71,89,91,76,61,81.86
+1606,Maria,Perkins,maria.perkins.1606@gslingacademy.com,female,false,5,false,35,Lawyer,86,86,100,86,94,87,85,89.14
+1609,Tina,Smith,tina.smith.1609@gslingacademy.com,female,false,3,false,24,Software Engineer,91,69,82,87,100,93,100,88.86
+1612,Joshua,Davis,joshua.davis.1612@gslingacademy.com,male,false,6,false,5,Game Developer,88,82,99,65,83,65,98,82.86
+1613,Laura,Sanders,laura.sanders.1613@gslingacademy.com,female,false,1,false,33,Lawyer,100,82,85,68,97,81,100,87.57
+1614,Evan,Francis,evan.francis.1614@gslingacademy.com,male,false,2,false,15,Unknown,100,62,84,66,88,90,71,80.14
+1617,Justin,Brooks,justin.brooks.1617@gslingacademy.com,male,false,3,false,47,Doctor,90,86,98,97,99,96,85,93.0
+1618,Kayla,Krueger,kayla.krueger.1618@gslingacademy.com,female,false,4,false,6,Unknown,67,88,89,90,78,84,73,81.29
+1619,Justin,Kim,justin.kim.1619@gslingacademy.com,male,false,5,true,3,Real Estate Developer,68,91,78,63,90,95,80,80.71
+1620,Christian,Blankenship,christian.blankenship.1620@gslingacademy.com,male,false,1,true,42,Doctor,93,90,93,89,92,93,100,92.86
+1621,Todd,Williams,todd.williams.1621@gslingacademy.com,male,false,1,false,22,Construction Engineer,94,95,80,60,89,93,88,85.57
+1622,Victoria,Perez,victoria.perez.1622@gslingacademy.com,female,false,7,false,1,Business Owner,88,96,74,90,82,70,83,83.29
+1624,Christopher,Meyer,christopher.meyer.1624@gslingacademy.com,male,false,4,false,50,Doctor,99,89,87,90,87,90,95,91.0
+1626,Karen,Ramsey,karen.ramsey.1626@gslingacademy.com,female,false,4,false,31,Lawyer,73,95,78,79,84,89,96,84.86
+1628,Gary,Odonnell,gary.odonnell.1628@gslingacademy.com,male,false,1,true,25,Lawyer,76,87,98,88,94,86,64,84.71
+1629,Ann,Scott,ann.scott.1629@gslingacademy.com,female,false,2,false,22,Stock Investor,91,93,82,81,95,91,70,86.14
+1631,Lauren,Morrison,lauren.morrison.1631@gslingacademy.com,female,false,5,false,26,Doctor,90,92,95,85,93,69,65,84.14
+1632,Alexander,Brown,alexander.brown.1632@gslingacademy.com,male,false,9,false,3,Business Owner,93,83,61,95,70,93,65,80.0
+1636,Anthony,Peterson,anthony.peterson.1636@gslingacademy.com,male,false,3,false,27,Accountant,96,64,76,97,81,87,99,85.71
+1638,Jennifer,Stewart,jennifer.stewart.1638@gslingacademy.com,female,false,1,true,19,Unknown,70,96,60,87,92,63,95,80.43
+1639,James,Compton,james.compton.1639@gslingacademy.com,male,false,2,false,47,Doctor,90,90,93,87,93,99,100,93.14
+1641,Stephanie,Green,stephanie.green.1641@gslingacademy.com,female,false,2,false,29,Software Engineer,89,90,72,98,96,84,87,88.0
+1642,Garrett,Nichols,garrett.nichols.1642@gslingacademy.com,male,false,2,true,14,Software Engineer,86,99,90,61,66,96,87,83.57
+1643,Erica,Lopez,erica.lopez.1643@gslingacademy.com,female,false,5,false,4,Artist,80,61,89,98,73,90,88,82.71
+1644,Lisa,Benitez,lisa.benitez.1644@gslingacademy.com,female,false,4,false,15,Software Engineer,93,77,85,95,60,99,67,82.29
+1645,Cheryl,Gutierrez,cheryl.gutierrez.1645@gslingacademy.com,female,false,5,false,32,Software Engineer,87,91,86,96,65,77,83,83.57
+1646,Stephen,Hawkins,stephen.hawkins.1646@gslingacademy.com,male,false,7,false,33,Stock Investor,86,88,96,86,87,99,80,88.86
+1647,Natalie,Williams,natalie.williams.1647@gslingacademy.com,female,false,4,true,29,Software Engineer,87,80,97,98,91,64,97,87.71
+1648,Anthony,Arnold,anthony.arnold.1648@gslingacademy.com,male,false,2,false,31,Lawyer,96,83,97,100,85,92,69,88.86
+1649,Deanna,Coleman,deanna.coleman.1649@gslingacademy.com,female,false,5,false,29,Lawyer,90,89,70,90,83,82,87,84.43
+1650,Lisa,Barber,lisa.barber.1650@gslingacademy.com,female,true,5,false,0,Business Owner,89,65,65,91,76,91,92,81.29
+1652,Amy,White,amy.white.1652@gslingacademy.com,female,false,3,false,42,Doctor,99,100,87,96,93,92,88,93.57
+1653,Beverly,Chavez,beverly.chavez.1653@gslingacademy.com,female,true,9,true,2,Business Owner,99,65,100,93,91,60,83,84.43
+1654,Richard,Cortez,richard.cortez.1654@gslingacademy.com,male,false,3,false,1,Real Estate Developer,55,81,72,100,87,85,94,82.0
+1657,Lori,Roberts,lori.roberts.1657@gslingacademy.com,female,false,2,true,35,Software Engineer,94,97,90,93,85,95,92,92.29
+1658,Robert,Kirby,robert.kirby.1658@gslingacademy.com,male,false,1,false,1,Game Developer,85,61,100,75,70,89,80,80.0
+1659,Eric,Ross,eric.ross.1659@gslingacademy.com,male,true,0,false,12,Unknown,78,70,90,68,90,87,77,80.0
+1664,Matthew,Bartlett,matthew.bartlett.1664@gslingacademy.com,male,false,5,true,27,Lawyer,81,94,61,86,72,97,82,81.86
+1665,Kendra,Perez,kendra.perez.1665@gslingacademy.com,female,true,6,false,18,Banker,77,90,74,65,100,76,80,80.29
+1666,Daniel,Brewer,daniel.brewer.1666@gslingacademy.com,male,false,2,false,28,Software Engineer,97,97,70,94,66,83,66,81.86
+1668,Nicholas,Conrad,nicholas.conrad.1668@gslingacademy.com,male,false,7,false,42,Doctor,91,96,96,90,97,85,98,93.29
+1670,David,Brown,david.brown.1670@gslingacademy.com,male,false,4,false,31,Software Engineer,97,93,60,90,85,72,83,82.86
+1671,Charlotte,Zuniga,charlotte.zuniga.1671@gslingacademy.com,female,false,8,false,34,Lawyer,83,94,93,62,92,98,94,88.0
+1672,Luis,Knight,luis.knight.1672@gslingacademy.com,male,false,1,true,5,Real Estate Developer,98,83,93,73,100,82,81,87.14
+1673,Matthew,Moore,matthew.moore.1673@gslingacademy.com,male,false,3,false,46,Doctor,91,88,88,91,85,95,88,89.43
+1674,Jennifer,Chan,jennifer.chan.1674@gslingacademy.com,female,false,3,false,9,Government Officer,82,84,93,89,88,76,98,87.14
+1675,Christopher,Evans,christopher.evans.1675@gslingacademy.com,male,false,5,false,26,Lawyer,77,86,62,85,72,98,90,81.43
+1676,Tara,Haynes,tara.haynes.1676@gslingacademy.com,female,false,3,false,31,Software Engineer,95,98,76,61,87,72,100,84.14
+1679,Patricia,Rivera,patricia.rivera.1679@gslingacademy.com,female,false,3,true,5,Government Officer,69,87,91,82,86,77,80,81.71
+1681,Scott,Baxter,scott.baxter.1681@gslingacademy.com,male,false,1,false,33,Doctor,85,97,95,97,98,84,94,92.86
+1682,Kyle,Rubio,kyle.rubio.1682@gslingacademy.com,male,false,3,false,16,Banker,79,100,72,89,68,99,76,83.29
+1684,Andre,Graham,andre.graham.1684@gslingacademy.com,male,false,7,false,10,Government Officer,78,69,87,93,83,94,75,82.71
+1686,William,Holt,william.holt.1686@gslingacademy.com,male,false,1,false,12,Stock Investor,93,86,61,71,98,79,87,82.14
+1687,Tammy,Morris,tammy.morris.1687@gslingacademy.com,female,false,3,false,25,Banker,94,76,100,60,80,94,61,80.71
+1688,Kimberly,Bates,kimberly.bates.1688@gslingacademy.com,female,false,3,false,23,Banker,95,83,94,83,75,99,75,86.29
+1694,Angel,Williams,angel.williams.1694@gslingacademy.com,male,false,6,false,5,Artist,81,97,88,81,63,88,67,80.71
+1696,Dustin,Stanley,dustin.stanley.1696@gslingacademy.com,male,false,5,true,4,Real Estate Developer,87,77,64,84,84,94,80,81.43
+1697,Jennifer,Lewis,jennifer.lewis.1697@gslingacademy.com,female,true,8,false,2,Business Owner,94,62,100,87,91,89,93,88.0
+1698,Mark,Gardner,mark.gardner.1698@gslingacademy.com,male,false,2,false,35,Unknown,98,92,91,89,95,92,90,92.43
+1699,Laura,Barber,laura.barber.1699@gslingacademy.com,female,false,2,true,34,Lawyer,97,89,76,61,91,91,70,82.14
+1700,Nicole,Weeks,nicole.weeks.1700@gslingacademy.com,female,false,1,false,7,Designer,83,81,70,90,73,89,87,81.86
+1701,Ricky,Walker,ricky.walker.1701@gslingacademy.com,male,false,0,false,14,Construction Engineer,92,92,92,66,90,68,66,80.86
+1702,Whitney,Walls,whitney.walls.1702@gslingacademy.com,female,false,1,false,24,Doctor,100,74,80,84,85,82,74,82.71
+1708,Rebecca,Pearson,rebecca.pearson.1708@gslingacademy.com,female,false,3,true,1,Artist,90,96,89,88,94,73,77,86.71
+1710,James,Sherman,james.sherman.1710@gslingacademy.com,male,false,2,false,2,Designer,82,73,64,95,87,73,99,81.86
+1711,Justin,Johnson,justin.johnson.1711@gslingacademy.com,male,false,4,false,3,Game Developer,80,61,96,89,96,61,80,80.43
+1713,Jesse,Melton,jesse.melton.1713@gslingacademy.com,male,false,1,false,48,Doctor,99,93,88,92,99,94,95,94.29
+1714,Jon,Mendoza,jon.mendoza.1714@gslingacademy.com,male,false,2,false,32,Lawyer,95,95,92,61,63,81,100,83.86
+1715,Samantha,Anderson,samantha.anderson.1715@gslingacademy.com,female,false,6,false,1,Unknown,76,69,100,88,65,96,70,80.57
+1716,Lindsay,Love,lindsay.love.1716@gslingacademy.com,female,false,1,false,22,Doctor,91,92,81,98,88,76,99,89.29
+1719,Brian,Baker,brian.baker.1719@gslingacademy.com,male,false,3,true,26,Software Engineer,85,68,73,94,88,86,77,81.57
+1720,Joshua,Dillon,joshua.dillon.1720@gslingacademy.com,male,false,5,false,46,Doctor,100,97,94,87,89,91,100,94.0
+1721,Christopher,Stephens,christopher.stephens.1721@gslingacademy.com,male,true,4,false,31,Scientist,77,81,80,95,80,74,80,81.0
+1724,Mark,Mathews,mark.mathews.1724@gslingacademy.com,male,false,6,false,21,Accountant,79,74,78,97,87,85,79,82.71
+1725,Teresa,Lopez,teresa.lopez.1725@gslingacademy.com,female,false,2,false,26,Designer,85,89,72,80,99,94,90,87.0
+1727,Lisa,Sosa,lisa.sosa.1727@gslingacademy.com,female,false,1,true,11,Banker,99,91,73,77,81,75,90,83.71
+1731,Keith,Smith,keith.smith.1731@gslingacademy.com,male,true,5,false,15,Software Engineer,85,76,61,93,98,87,67,81.0
+1732,Eric,Erickson,eric.erickson.1732@gslingacademy.com,male,false,4,false,32,Lawyer,87,82,74,77,100,93,65,82.57
+1734,Kyle,Harrison,kyle.harrison.1734@gslingacademy.com,male,false,1,false,31,Scientist,85,60,92,92,85,62,84,80.0
+1735,Duane,Meyers,duane.meyers.1735@gslingacademy.com,male,false,2,false,19,Software Engineer,91,69,90,76,79,80,82,81.0
+1736,Marissa,May,marissa.may.1736@gslingacademy.com,female,false,1,false,16,Software Engineer,86,96,83,78,71,78,75,81.0
+1737,Shane,Lopez,shane.lopez.1737@gslingacademy.com,male,false,1,false,29,Lawyer,78,80,72,65,90,99,95,82.71
+1738,Eric,Obrien,eric.obrien.1738@gslingacademy.com,male,false,3,false,26,Lawyer,71,92,92,96,81,81,85,85.43
+1739,Kevin,Joyce,kevin.joyce.1739@gslingacademy.com,male,true,4,false,27,Lawyer,72,85,92,83,84,96,81,84.71
+1740,Thomas,Ward,thomas.ward.1740@gslingacademy.com,male,false,3,false,35,Software Engineer,88,92,88,100,89,94,87,91.14
+1741,Toni,Smith,toni.smith.1741@gslingacademy.com,female,false,5,false,26,Unknown,68,100,94,69,93,64,93,83.0
+1742,Caitlin,Moody,caitlin.moody.1742@gslingacademy.com,female,true,2,false,28,Doctor,81,75,94,93,87,77,67,82.0
+1743,Justin,Ryan,justin.ryan.1743@gslingacademy.com,male,true,1,false,32,Banker,92,69,92,91,82,89,69,83.43
+1744,Joseph,Griffin,joseph.griffin.1744@gslingacademy.com,male,false,0,false,33,Accountant,84,64,82,81,85,84,89,81.29
+1746,David,Ochoa,david.ochoa.1746@gslingacademy.com,male,false,1,false,18,Software Engineer,94,66,84,92,71,81,99,83.86
+1747,Bonnie,Brown,bonnie.brown.1747@gslingacademy.com,female,false,1,true,9,Unknown,64,89,91,99,60,98,93,84.86
+1748,Michael,Evans,michael.evans.1748@gslingacademy.com,male,true,5,false,25,Stock Investor,81,88,85,90,93,62,96,85.0
+1749,Molly,Meadows,molly.meadows.1749@gslingacademy.com,female,false,1,true,18,Teacher,80,93,89,79,89,93,100,89.0
+1751,Patricia,Phelps,patricia.phelps.1751@gslingacademy.com,female,false,4,true,34,Lawyer,87,90,98,90,83,94,84,89.43
+1753,Anthony,Johns,anthony.johns.1753@gslingacademy.com,male,false,3,false,14,Government Officer,60,90,87,91,78,77,82,80.71
+1755,Amanda,Cox,amanda.cox.1755@gslingacademy.com,female,false,3,false,35,Scientist,95,97,89,97,99,85,92,93.43
+1757,Sydney,Wood,sydney.wood.1757@gslingacademy.com,female,false,2,false,27,Lawyer,76,100,94,81,60,85,73,81.29
+1760,Christina,Garcia,christina.garcia.1760@gslingacademy.com,female,false,5,false,6,Government Officer,89,73,71,97,78,99,60,81.0
+1761,Misty,Anderson,misty.anderson.1761@gslingacademy.com,female,false,3,false,18,Banker,85,95,77,71,75,95,94,84.57
+1766,Erin,Cannon,erin.cannon.1766@gslingacademy.com,female,true,0,false,34,Lawyer,91,85,81,93,100,87,77,87.71
+1769,Morgan,Cisneros,morgan.cisneros.1769@gslingacademy.com,female,false,5,false,10,Banker,81,77,88,92,65,92,87,83.14
+1770,Amber,Stuart,amber.stuart.1770@gslingacademy.com,female,false,4,true,35,Lawyer,98,88,88,89,90,90,90,90.43
+1772,Daniel,Gonzalez,daniel.gonzalez.1772@gslingacademy.com,male,false,2,true,30,Scientist,85,83,94,100,89,68,89,86.86
+1773,Joseph,Jones,joseph.jones.1773@gslingacademy.com,male,false,2,false,35,Lawyer,90,89,96,94,100,88,85,91.71
+1775,Deborah,Butler,deborah.butler.1775@gslingacademy.com,female,false,6,true,10,Government Officer,78,84,71,93,78,78,87,81.29
+1778,Chad,Gomez,chad.gomez.1778@gslingacademy.com,male,true,3,false,30,Lawyer,97,88,94,75,66,91,64,82.14
+1780,Brian,Wright,brian.wright.1780@gslingacademy.com,male,false,3,true,18,Construction Engineer,98,67,80,68,80,88,85,80.86
+1781,Jessica,Smith,jessica.smith.1781@gslingacademy.com,female,true,8,true,0,Business Owner,92,78,78,85,94,94,73,84.86
+1782,Thomas,Brooks,thomas.brooks.1782@gslingacademy.com,male,true,5,false,15,Software Engineer,92,92,74,96,95,77,76,86.0
+1783,Kimberly,Knox,kimberly.knox.1783@gslingacademy.com,female,true,3,false,43,Doctor,86,99,87,88,99,89,86,90.57
+1784,Jamie,Mccarthy,jamie.mccarthy.1784@gslingacademy.com,male,false,5,false,16,Designer,91,69,97,76,97,81,86,85.29
+1787,Renee,Smith,renee.smith.1787@gslingacademy.com,female,false,1,false,34,Lawyer,99,81,92,86,65,99,79,85.86
+1788,Tony,Hopkins,tony.hopkins.1788@gslingacademy.com,male,true,2,false,34,Software Engineer,95,90,65,84,86,88,94,86.0
+1789,Thomas,Buckley,thomas.buckley.1789@gslingacademy.com,male,false,3,false,18,Software Engineer,100,93,99,65,72,79,88,85.14
+1790,Debra,Evans,debra.evans.1790@gslingacademy.com,female,false,5,true,21,Unknown,79,86,84,84,63,82,94,81.71
+1791,Richard,Bell,richard.bell.1791@gslingacademy.com,male,true,3,true,3,Business Owner,80,95,96,96,94,84,93,91.14
+1792,Katelyn,Watkins,katelyn.watkins.1792@gslingacademy.com,female,false,4,false,31,Doctor,93,81,88,90,89,95,81,88.14
+1793,Michele,Stout,michele.stout.1793@gslingacademy.com,female,false,5,true,17,Software Engineer,95,75,79,79,93,85,71,82.43
+1798,Karen,Rodriguez,karen.rodriguez.1798@gslingacademy.com,female,false,3,false,30,Doctor,95,94,82,87,93,93,90,90.57
+1799,Sara,Johnson,sara.johnson.1799@gslingacademy.com,female,false,2,false,20,Accountant,99,70,97,93,87,90,88,89.14
+1802,Ricardo,Juarez,ricardo.juarez.1802@gslingacademy.com,male,false,7,false,3,Game Developer,91,63,86,81,90,98,63,81.71
+1803,Tony,Castillo,tony.castillo.1803@gslingacademy.com,male,true,1,false,24,Software Engineer,89,82,76,92,97,66,60,80.29
+1804,Brian,Kelly,brian.kelly.1804@gslingacademy.com,male,false,1,false,37,Doctor,98,87,96,89,100,85,91,92.29
+1805,Tyler,Moore,tyler.moore.1805@gslingacademy.com,male,false,2,false,28,Unknown,100,82,72,97,74,75,81,83.0
+1808,Rebecca,Huang,rebecca.huang.1808@gslingacademy.com,female,false,7,false,40,Doctor,85,99,87,85,91,88,90,89.29
+1809,Alan,Santos,alan.santos.1809@gslingacademy.com,male,false,3,true,35,Unknown,86,87,97,92,85,99,86,90.29
+1810,Martin,Duran,martin.duran.1810@gslingacademy.com,male,false,4,true,34,Doctor,91,71,99,96,85,79,74,85.0
+1811,Christopher,Gutierrez,christopher.gutierrez.1811@gslingacademy.com,male,false,2,false,24,Software Engineer,90,76,100,73,90,64,86,82.71
+1812,Brandy,Maldonado,brandy.maldonado.1812@gslingacademy.com,female,false,6,false,35,Scientist,91,91,92,95,98,91,85,91.86
+1813,Brenda,Sanders,brenda.sanders.1813@gslingacademy.com,female,true,6,false,0,Business Owner,80,83,93,81,95,87,61,82.86
+1814,Drew,Mccann,drew.mccann.1814@gslingacademy.com,male,false,1,false,35,Doctor,95,89,92,87,95,86,93,91.0
+1815,Joshua,Ayala,joshua.ayala.1815@gslingacademy.com,male,false,5,true,18,Unknown,94,97,69,81,100,68,68,82.43
+1817,William,Khan,william.khan.1817@gslingacademy.com,male,false,2,false,16,Construction Engineer,87,80,85,60,96,81,83,81.71
+1818,William,Avery,william.avery.1818@gslingacademy.com,male,false,5,false,28,Software Engineer,100,75,72,79,61,94,82,80.43
+1819,John,Fuller,john.fuller.1819@gslingacademy.com,male,false,3,false,14,Government Officer,93,99,72,79,83,87,73,83.71
+1820,Jeremy,Coleman,jeremy.coleman.1820@gslingacademy.com,male,false,3,false,25,Doctor,99,70,89,86,92,65,64,80.71
+1823,Christopher,Jensen,christopher.jensen.1823@gslingacademy.com,male,false,0,false,15,Software Engineer,92,100,83,74,73,66,83,81.57
+1824,Luis,Little,luis.little.1824@gslingacademy.com,male,false,10,false,46,Doctor,100,93,88,98,99,89,95,94.57
+1825,Joseph,Garcia,joseph.garcia.1825@gslingacademy.com,male,false,2,false,34,Lawyer,89,97,77,90,93,87,90,89.0
+1826,Michael,York,michael.york.1826@gslingacademy.com,male,false,2,false,27,Lawyer,97,81,71,77,90,86,80,83.14
+1827,Debbie,Landry,debbie.landry.1827@gslingacademy.com,female,true,4,false,28,Doctor,99,63,97,90,99,99,100,92.43
+1828,Michael,Gordon,michael.gordon.1828@gslingacademy.com,male,false,3,false,33,Scientist,100,63,96,95,92,76,88,87.14
+1829,Melissa,Harris,melissa.harris.1829@gslingacademy.com,female,false,5,false,12,Banker,86,87,72,66,94,78,94,82.43
+1830,Jonathon,Wilson,jonathon.wilson.1830@gslingacademy.com,male,false,0,false,27,Lawyer,77,99,94,81,80,87,98,88.0
+1833,Steven,Webster,steven.webster.1833@gslingacademy.com,male,false,2,false,26,Lawyer,94,93,92,67,61,85,94,83.71
+1834,Tina,Harrison,tina.harrison.1834@gslingacademy.com,female,false,1,false,35,Designer,94,88,87,97,93,86,94,91.29
+1836,Renee,Cruz,renee.cruz.1836@gslingacademy.com,female,false,3,false,14,Writer,89,73,96,84,96,98,77,87.57
+1839,Heather,Gutierrez,heather.gutierrez.1839@gslingacademy.com,female,false,3,false,19,Unknown,93,73,67,100,63,92,86,82.0
+1841,Danielle,Kelley,danielle.kelley.1841@gslingacademy.com,female,false,2,false,29,Unknown,97,86,72,81,85,70,72,80.43
+1842,Michael,Mccall,michael.mccall.1842@gslingacademy.com,male,false,1,false,14,Banker,78,66,92,61,98,76,99,81.43
+1844,Franklin,Riley,franklin.riley.1844@gslingacademy.com,male,false,0,false,29,Stock Investor,86,95,61,96,89,99,84,87.14
+1845,Caitlin,Duncan,caitlin.duncan.1845@gslingacademy.com,female,false,1,false,2,Artist,87,78,74,75,95,69,99,82.43
+1846,Robin,Reeves,robin.reeves.1846@gslingacademy.com,female,false,6,false,25,Lawyer,81,82,69,94,88,95,84,84.71
+1848,Peter,Santos,peter.santos.1848@gslingacademy.com,male,false,2,true,11,Banker,81,85,91,94,97,93,65,86.57
+1849,Daryl,Arnold,daryl.arnold.1849@gslingacademy.com,male,false,1,true,4,Designer,65,95,89,96,78,85,80,84.0
+1850,Michael,Davis,michael.davis.1850@gslingacademy.com,male,false,2,false,33,Lawyer,83,91,76,71,82,82,79,80.57
+1851,Leslie,Cox,leslie.cox.1851@gslingacademy.com,female,false,3,true,22,Doctor,98,79,87,86,98,85,85,88.29
+1852,Jamie,Carter,jamie.carter.1852@gslingacademy.com,female,false,0,false,34,Doctor,83,84,91,84,85,91,92,87.14
+1853,Shane,Payne,shane.payne.1853@gslingacademy.com,male,false,1,false,22,Software Engineer,85,60,85,76,90,75,93,80.57
+1856,Donald,Carney,donald.carney.1856@gslingacademy.com,male,false,1,false,12,Government Officer,83,87,87,80,81,79,98,85.0
+1857,Michelle,Brown,michelle.brown.1857@gslingacademy.com,female,false,2,false,35,Unknown,92,92,99,87,100,88,97,93.57
+1861,Kyle,Rodriguez,kyle.rodriguez.1861@gslingacademy.com,male,false,0,false,19,Banker,97,95,91,97,96,90,67,90.43
+1864,John,Mitchell,john.mitchell.1864@gslingacademy.com,male,false,9,false,12,Writer,81,72,87,84,97,94,89,86.29
+1865,Billy,Compton,billy.compton.1865@gslingacademy.com,male,false,1,false,18,Software Engineer,92,99,100,64,100,65,99,88.43
+1871,Wanda,Pearson,wanda.pearson.1871@gslingacademy.com,female,false,0,false,31,Scientist,88,61,95,91,99,64,90,84.0
+1873,Andrew,Reed,andrew.reed.1873@gslingacademy.com,male,false,3,false,35,Banker,87,93,88,97,91,88,88,90.29
+1874,David,Castro,david.castro.1874@gslingacademy.com,male,false,1,true,41,Doctor,89,95,97,99,87,90,91,92.57
+1877,Julie,Rogers,julie.rogers.1877@gslingacademy.com,female,false,3,false,30,Scientist,92,88,99,92,89,66,76,86.0
+1880,Daniel,Murray,daniel.murray.1880@gslingacademy.com,male,false,1,false,2,Business Owner,98,92,82,56,71,79,89,81.0
+1882,Bridget,Martin,bridget.martin.1882@gslingacademy.com,female,false,2,false,32,Lawyer,90,96,95,80,93,95,67,88.0
+1883,Maureen,Hart,maureen.hart.1883@gslingacademy.com,female,true,2,false,18,Teacher,84,93,74,76,95,90,64,82.29
+1886,Angela,Koch,angela.koch.1886@gslingacademy.com,female,false,2,false,15,Teacher,86,63,82,61,96,98,83,81.29
+1891,Jillian,Arroyo,jillian.arroyo.1891@gslingacademy.com,female,true,4,false,2,Game Developer,99,97,87,93,79,83,94,90.29
+1893,Brandon,Butler,brandon.butler.1893@gslingacademy.com,male,false,1,false,21,Software Engineer,89,87,81,67,93,98,68,83.29
+1894,Erica,Valdez,erica.valdez.1894@gslingacademy.com,female,false,6,false,12,Designer,83,79,87,66,78,93,82,81.14
+1900,Brian,Chan,brian.chan.1900@gslingacademy.com,male,false,2,false,19,Unknown,70,66,90,74,100,96,81,82.43
+1901,Katherine,Norman,katherine.norman.1901@gslingacademy.com,female,false,7,false,17,Teacher,67,80,86,98,83,82,76,81.71
+1902,Pamela,Gomez,pamela.gomez.1902@gslingacademy.com,female,false,3,true,9,Real Estate Developer,71,95,72,88,89,78,67,80.0
+1905,Roberto,Rodriguez,roberto.rodriguez.1905@gslingacademy.com,male,true,9,true,22,Software Engineer,94,80,72,90,60,78,94,81.14
+1906,Carla,Jackson,carla.jackson.1906@gslingacademy.com,female,false,3,false,10,Real Estate Developer,83,91,82,93,71,80,85,83.57
+1909,Sarah,Hansen,sarah.hansen.1909@gslingacademy.com,female,false,2,false,36,Doctor,94,100,95,92,95,88,88,93.14
+1910,Amy,Dominguez,amy.dominguez.1910@gslingacademy.com,female,false,3,false,34,Software Engineer,99,75,87,76,95,99,67,85.43
+1911,Mark,Jacobs,mark.jacobs.1911@gslingacademy.com,male,false,3,false,32,Doctor,82,98,100,100,100,64,87,90.14
+1912,Melissa,Mendoza,melissa.mendoza.1912@gslingacademy.com,female,false,2,false,28,Software Engineer,95,82,100,60,77,95,80,84.14
+1914,Michael,Webb,michael.webb.1914@gslingacademy.com,male,false,2,false,32,Software Engineer,90,90,82,64,75,82,93,82.29
+1916,Jeffrey,Miller,jeffrey.miller.1916@gslingacademy.com,male,false,2,false,21,Accountant,91,100,98,96,66,87,65,86.14
+1917,Rebecca,Castillo,rebecca.castillo.1917@gslingacademy.com,female,false,1,true,22,Writer,72,100,78,100,98,92,97,91.0
+1918,Amanda,Green,amanda.green.1918@gslingacademy.com,female,false,4,false,28,Banker,79,87,98,87,99,94,88,90.29
+1919,Joseph,Hess,joseph.hess.1919@gslingacademy.com,male,false,3,false,35,Construction Engineer,85,90,96,95,95,88,90,91.29
+1920,Kyle,Novak,kyle.novak.1920@gslingacademy.com,male,false,1,false,35,Lawyer,100,87,85,90,92,99,94,92.43
+1921,Kara,Coleman,kara.coleman.1921@gslingacademy.com,female,false,4,true,16,Banker,96,70,65,63,97,97,98,83.71
+1922,Daniel,Martin,daniel.martin.1922@gslingacademy.com,male,false,1,true,20,Banker,85,96,71,67,98,92,91,85.71
+1923,Andrea,Richards,andrea.richards.1923@gslingacademy.com,female,false,4,false,27,Software Engineer,90,82,98,61,92,67,80,81.43
+1924,Sydney,Clay,sydney.clay.1924@gslingacademy.com,female,false,6,false,14,Banker,94,96,94,99,67,98,67,87.86
+1925,Jeremy,Tran,jeremy.tran.1925@gslingacademy.com,male,false,1,false,35,Construction Engineer,98,85,100,94,93,92,94,93.71
+1929,Catherine,Brooks,catherine.brooks.1929@gslingacademy.com,female,true,6,true,33,Software Engineer,94,90,79,69,100,72,98,86.0
+1930,Anita,Gonzalez,anita.gonzalez.1930@gslingacademy.com,female,false,2,true,24,Banker,99,84,94,76,62,79,67,80.14
+1931,James,Hudson,james.hudson.1931@gslingacademy.com,male,false,2,false,5,Unknown,81,91,85,64,82,90,94,83.86
+1932,Alicia,Rodriguez,alicia.rodriguez.1932@gslingacademy.com,female,false,5,false,8,Teacher,61,100,85,99,65,79,86,82.14
+1933,Tracy,Martinez,tracy.martinez.1933@gslingacademy.com,female,false,2,true,8,Teacher,68,95,76,97,91,78,71,82.29
+1938,Carol,Ramos,carol.ramos.1938@gslingacademy.com,female,false,6,false,1,Artist,96,66,76,71,94,72,86,80.14
+1939,Michael,Adams,michael.adams.1939@gslingacademy.com,male,false,2,false,14,Software Engineer,90,92,95,88,88,85,92,90.0
+1941,Matthew,Gonzalez,matthew.gonzalez.1941@gslingacademy.com,male,true,1,false,31,Doctor,99,78,99,88,96,96,90,92.29
+1943,Andrew,Olson,andrew.olson.1943@gslingacademy.com,male,false,2,false,28,Accountant,98,88,81,65,59,84,87,80.29
+1945,Benjamin,Marks,benjamin.marks.1945@gslingacademy.com,male,false,1,true,19,Software Engineer,96,96,80,93,82,65,70,83.14
+1946,Christopher,Gonzales,christopher.gonzales.1946@gslingacademy.com,male,false,3,false,17,Stock Investor,80,98,99,90,64,86,93,87.14
+1948,Tracy,Hendricks,tracy.hendricks.1948@gslingacademy.com,male,false,2,false,23,Software Engineer,91,79,70,94,77,83,81,82.14
+1951,Vicki,Jackson,vicki.jackson.1951@gslingacademy.com,female,false,2,true,33,Lawyer,89,89,69,87,69,97,79,82.71
+1952,Anne,Malone,anne.malone.1952@gslingacademy.com,female,true,2,true,1,Game Developer,81,73,99,72,100,90,64,82.71
+1953,Danielle,Johnson,danielle.johnson.1953@gslingacademy.com,female,false,2,false,35,Writer,97,85,86,99,96,90,88,91.57
+1955,Andrea,Delgado,andrea.delgado.1955@gslingacademy.com,female,false,2,false,2,Game Developer,99,86,83,80,69,96,88,85.86
+1957,Jessica,Beasley,jessica.beasley.1957@gslingacademy.com,female,false,3,false,38,Doctor,100,92,87,94,85,97,100,93.57
+1959,Dennis,Richardson,dennis.richardson.1959@gslingacademy.com,male,true,10,true,3,Game Developer,88,71,99,74,76,97,87,84.57
+1960,Peggy,Hoover,peggy.hoover.1960@gslingacademy.com,female,true,5,false,11,Teacher,75,100,100,82,63,84,82,83.71
+1961,Peter,Rice,peter.rice.1961@gslingacademy.com,male,false,1,false,1,Game Developer,87,91,97,82,79,69,62,81.0
+1963,Michael,Parker,michael.parker.1963@gslingacademy.com,male,false,3,false,43,Doctor,88,98,94,96,96,89,92,93.29
+1964,David,Calderon,david.calderon.1964@gslingacademy.com,male,false,1,false,47,Doctor,86,93,91,94,93,88,86,90.14
+1973,Beverly,Dawson,beverly.dawson.1973@gslingacademy.com,female,true,1,false,31,Scientist,77,80,86,87,98,98,88,87.71
+1974,Lisa,Stewart,lisa.stewart.1974@gslingacademy.com,female,false,4,true,26,Software Engineer,95,97,84,97,75,92,92,90.29
+1975,Dwayne,Sims,dwayne.sims.1975@gslingacademy.com,male,false,6,true,11,Banker,77,97,88,89,74,95,64,83.43
+1976,Ashley,Fleming,ashley.fleming.1976@gslingacademy.com,female,true,6,false,6,Designer,90,74,92,67,83,73,89,81.14
+1980,Allison,Henderson,allison.henderson.1980@gslingacademy.com,female,false,3,false,27,Lawyer,87,86,83,80,90,90,61,82.43
+1981,Alison,Palmer,alison.palmer.1981@gslingacademy.com,female,false,2,false,30,Lawyer,80,81,96,92,100,91,87,89.57
+1983,Debra,Gilbert,debra.gilbert.1983@gslingacademy.com,female,false,0,false,8,Teacher,83,91,69,74,98,86,76,82.43
+1984,Mary,Jackson,mary.jackson.1984@gslingacademy.com,female,false,2,false,21,Banker,92,77,91,79,98,77,87,85.86
+1986,Benjamin,Williams,benjamin.williams.1986@gslingacademy.com,male,false,4,false,3,Government Officer,72,81,89,92,88,87,82,84.43
+1987,David,Frank,david.frank.1987@gslingacademy.com,male,false,1,false,32,Doctor,89,74,94,87,92,82,79,85.29
+1988,Holly,Erickson,holly.erickson.1988@gslingacademy.com,female,false,6,false,8,Designer,97,91,61,75,95,61,89,81.29
+1990,Samuel,Baker,samuel.baker.1990@gslingacademy.com,male,false,2,false,17,Stock Investor,77,86,97,85,77,88,93,86.14
+1992,Charlotte,Rowe,charlotte.rowe.1992@gslingacademy.com,female,false,4,false,27,Lawyer,88,96,79,70,95,90,99,88.14
+1993,John,Peterson,john.peterson.1993@gslingacademy.com,male,false,2,true,12,Banker,79,83,76,99,100,84,71,84.57
+1994,Shawn,Ochoa,shawn.ochoa.1994@gslingacademy.com,male,false,3,false,46,Doctor,92,92,91,95,88,94,93,92.14
+1998,Madison,Cross,madison.cross.1998@gslingacademy.com,female,false,5,false,14,Software Engineer,97,85,63,93,68,94,78,82.57
+1999,Brittany,Compton,brittany.compton.1999@gslingacademy.com,female,true,10,true,5,Business Owner,51,96,72,89,95,88,75,80.86
+2000,Natalie,Smith,natalie.smith.2000@gslingacademy.com,female,false,5,false,27,Accountant,82,99,91,69,83,93,100,88.14
